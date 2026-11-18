@@ -10868,7 +10868,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Voltage" "33V"
+			(at 63.5 60.96 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "power:GND")
 		(at 314.96 50.8 0)
@@ -11580,7 +11589,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Voltage" "16V"
+			(at 121.92 228.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:R")
 		(at 78.74 137.16 90)
@@ -11659,7 +11677,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Power" "125mW"
+			(at 78.74 137.16 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:Polyfuse_Small")
 		(at 63.5 137.16 90)
@@ -11738,7 +11765,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Voltage" "33V"
+			(at 63.5 137.16 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:Polyfuse_Small")
 		(at 63.5 30.48 90)
@@ -11817,7 +11853,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Voltage" "33V"
+			(at 63.5 30.48 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:L")
 		(at 223.52 228.6 270)
@@ -11997,7 +12042,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Power" "100mW"
+			(at 109.22 125.73 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:FerriteBead_Small")
 		(at 50.8 76.2 90)
@@ -12390,7 +12444,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Voltage" "16V"
+			(at 91.44 228.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "power:GND")
 		(at 142.24 232.41 0)
@@ -12546,7 +12609,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Power" "100mW"
+			(at 102.87 91.44 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:R")
 		(at 304.8 124.46 90)
@@ -12625,7 +12697,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Power" "100mW"
+			(at 304.8 124.46 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:R")
 		(at 281.94 228.6 90)
@@ -12704,7 +12785,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Power" "100mW"
+			(at 281.94 228.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "power:GND")
 		(at 109.22 144.78 0)
@@ -12937,7 +13027,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Power" "100mW"
+			(at 102.87 121.92 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "power:PWR_FLAG")
 		(at 121.92 224.79 0)
@@ -13255,7 +13354,25 @@
 				)
 			)
 		)
-	)
+	
+		(property "Power" "500mW"
+			(at 88.9 80.01 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "3.3V"
+			(at 88.9 80.01 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:Polyfuse_Small")
 		(at 74.93 195.58 90)
@@ -13334,7 +13451,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Voltage" "33V"
+			(at 74.93 195.58 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:R")
 		(at 109.22 140.97 0)
@@ -13424,7 +13550,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Power" "100mW"
+			(at 109.22 140.97 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "power:GND")
 		(at 109.22 68.58 0)
@@ -13580,7 +13715,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Power" "125mW"
+			(at 78.74 76.2 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:R")
 		(at 109.22 110.49 0)
@@ -13670,7 +13814,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Power" "100mW"
+			(at 109.22 110.49 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "power:+1V1")
 		(at 229.87 228.6 0)
@@ -13903,7 +14056,25 @@
 				)
 			)
 		)
-	)
+	
+		(property "Power" "500mW"
+			(at 88.9 125.73 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "3.3V"
+			(at 88.9 125.73 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "power:GND")
 		(at 88.9 114.3 0)
@@ -14061,7 +14232,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Voltage" "16V"
+			(at 330.2 45.72 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:D_Zener")
 		(at 88.9 64.77 270)
@@ -14140,7 +14320,25 @@
 				)
 			)
 		)
-	)
+	
+		(property "Power" "500mW"
+			(at 88.9 64.77 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "3.3V"
+			(at 88.9 64.77 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "power:+3V3")
 		(at 132.08 171.45 0)
@@ -14307,7 +14505,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Power" "100mW"
+			(at 109.22 95.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "power:+3V3")
 		(at 193.04 219.71 0)
@@ -14465,7 +14672,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Voltage" "10V"
+			(at 40.64 228.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "power:+3V3")
 		(at 30.48 224.79 0)
@@ -14791,7 +15007,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Voltage" "33V"
+			(at 63.5 121.92 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "power:GND")
 		(at 109.22 99.06 0)
@@ -15369,7 +15594,25 @@
 				)
 			)
 		)
-	)
+	
+		(property "Power" "500mW"
+			(at 88.9 49.53 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "3.3V"
+			(at 88.9 49.53 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x02")
 		(at 370.84 172.72 0)
@@ -15690,7 +15933,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Voltage" "16V"
+			(at 60.96 228.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:C")
 		(at 162.56 228.6 0)
@@ -15771,7 +16023,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Voltage" "16V"
+			(at 162.56 228.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:R")
 		(at 177.8 199.39 0)
@@ -15850,7 +16111,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Power" "125mW"
+			(at 177.8 199.39 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:D_Zener")
 		(at 88.9 110.49 270)
@@ -15929,7 +16199,25 @@
 				)
 			)
 		)
-	)
+	
+		(property "Power" "500mW"
+			(at 88.9 110.49 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "3.3V"
+			(at 88.9 110.49 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "power:+3V3")
 		(at 365.76 127 90)
@@ -16087,7 +16375,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Voltage" "50V"
+			(at 260.35 233.68 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Memory_NVRAM:FM24C64B")
 		(at 302.26 45.72 0)
@@ -16505,7 +16802,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Power" "125mW"
+			(at 185.42 120.65 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x03")
 		(at 370.84 78.74 0)
@@ -16668,7 +16974,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Voltage" "16V"
+			(at 50.8 228.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "power:+3V3")
 		(at 302.26 165.1 0)
@@ -16824,7 +17139,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Power" "100mW"
+			(at 193.04 223.52 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:Polyfuse_Small")
 		(at 63.5 45.72 90)
@@ -16903,7 +17227,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Voltage" "33V"
+			(at 63.5 45.72 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "power:GND")
 		(at 88.9 68.58 0)
@@ -17059,7 +17392,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Voltage" "33V"
+			(at 63.5 76.2 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:C")
 		(at 203.2 233.68 0)
@@ -17140,7 +17482,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Voltage" "10V"
+			(at 203.2 233.68 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "power:GND")
 		(at 30.48 232.41 0)
@@ -17296,7 +17647,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Power" "100mW"
+			(at 102.87 106.68 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "power:GND")
 		(at 109.22 53.34 0)
@@ -17452,7 +17812,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Power" "125mW"
+			(at 78.74 60.96 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "power:+3V3")
 		(at 69.85 195.58 90)
@@ -17610,7 +17979,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Voltage" "10V"
+			(at 30.48 228.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "power:GND")
 		(at 88.9 144.78 0)
@@ -17924,7 +18302,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Power" "125mW"
+			(at 175.26 127 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "power:GND")
 		(at 302.26 53.34 0)
@@ -18091,7 +18478,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Power" "100mW"
+			(at 109.22 80.01 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "power:+3V3")
 		(at 365.76 96.52 90)
@@ -18324,7 +18720,25 @@
 				)
 			)
 		)
-	)
+	
+		(property "Power" "500mW"
+			(at 88.9 140.97 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "3.3V"
+			(at 88.9 140.97 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "power:GND")
 		(at 109.22 38.1 0)
@@ -18557,7 +18971,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Power" "100mW"
+			(at 102.87 45.72 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:R")
 		(at 102.87 76.2 90)
@@ -18636,7 +19059,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Power" "100mW"
+			(at 102.87 76.2 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "power:+3V3")
 		(at 215.9 99.06 0)
@@ -18792,7 +19224,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Power" "125mW"
+			(at 279.4 40.64 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "power:GND")
 		(at 365.76 203.2 270)
@@ -18959,7 +19400,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Power" "100mW"
+			(at 109.22 34.29 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x02")
 		(at 370.84 187.96 0)
@@ -19117,7 +19567,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Power" "125mW"
+			(at 78.74 91.44 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:R")
 		(at 78.74 45.72 90)
@@ -19196,7 +19655,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Power" "125mW"
+			(at 78.74 45.72 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:Polyfuse_Small")
 		(at 63.5 91.44 90)
@@ -19275,7 +19743,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Voltage" "33V"
+			(at 63.5 91.44 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "power:+3V3")
 		(at 311.15 124.46 0)
@@ -19431,7 +19908,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Power" "125mW"
+			(at 78.74 121.92 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:R")
 		(at 102.87 60.96 90)
@@ -19510,7 +19996,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Power" "100mW"
+			(at 102.87 60.96 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:Polyfuse_Small")
 		(at 63.5 106.68 90)
@@ -19589,7 +20084,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Voltage" "33V"
+			(at 63.5 106.68 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:C")
 		(at 71.12 228.6 0)
@@ -19670,7 +20174,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Voltage" "16V"
+			(at 71.12 228.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "power:GND")
 		(at 88.9 129.54 0)
@@ -19826,7 +20339,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Power" "125mW"
+			(at 167.64 199.39 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:R")
 		(at 78.74 106.68 90)
@@ -19905,7 +20427,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Power" "125mW"
+			(at 78.74 106.68 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x02")
 		(at 370.84 96.52 0)
@@ -20065,7 +20596,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Voltage" "16V"
+			(at 152.4 228.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:R")
 		(at 102.87 137.16 90)
@@ -20144,7 +20684,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Power" "100mW"
+			(at 102.87 137.16 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "power:PWR_FLAG")
 		(at 203.2 229.87 0)
@@ -20454,7 +21003,25 @@
 				)
 			)
 		)
-	)
+	
+		(property "Power" "500mW"
+			(at 88.9 34.29 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "3.3V"
+			(at 88.9 34.29 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Diode:BAT54C")
 		(at 93.98 176.53 180)
@@ -20619,7 +21186,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Voltage" "16V"
+			(at 111.76 228.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "power:+3V3")
 		(at 302.26 38.1 0)
@@ -20937,7 +21513,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Power" "125mW"
+			(at 78.74 30.48 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "power:GND")
 		(at 88.9 38.1 0)
@@ -21172,7 +21757,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Voltage" "50V"
+			(at 275.59 233.68 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "power:GND")
 		(at 275.59 237.49 0)
@@ -21561,7 +22155,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Voltage" "16V"
+			(at 101.6 228.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x10")
 		(at 35.56 180.34 0)
@@ -21743,7 +22346,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Power" "125mW"
+			(at 157.48 199.39 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:FerriteBead_Small")
 		(at 50.8 121.92 90)
@@ -21903,7 +22515,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Power" "125mW"
+			(at 271.78 40.64 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "RP2350:RP2354A")
 		(at 220.98 149.86 0)
@@ -22298,7 +22919,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Voltage" "16V"
+			(at 81.28 228.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "power:GND")
 		(at 365.76 157.48 270)
@@ -22533,7 +23163,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Voltage" "10V"
+			(at 142.24 228.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:FerriteBead_Small")
 		(at 50.8 91.44 90)
@@ -22770,7 +23409,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Power" "100mW"
+			(at 102.87 30.48 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:R")
 		(at 109.22 64.77 0)
@@ -22860,7 +23508,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Power" "100mW"
+			(at 109.22 64.77 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "power:GND")
 		(at 220.98 198.12 0)
@@ -23108,7 +23765,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Power" "100mW"
+			(at 109.22 49.53 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "power:+3V3")
 		(at 185.42 116.84 0)
@@ -23266,7 +23932,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Voltage" "16V"
+			(at 172.72 228.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:D_Zener")
 		(at 88.9 95.25 270)
@@ -23345,7 +24020,25 @@
 				)
 			)
 		)
-	)
+	
+		(property "Power" "500mW"
+			(at 88.9 95.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "3.3V"
+			(at 88.9 95.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "power:GND")
 		(at 185.42 137.16 0)
@@ -23503,7 +24196,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Voltage" "50V"
+			(at 185.42 133.35 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(sheet_instances
 		(path "/"
 			(page "1")
