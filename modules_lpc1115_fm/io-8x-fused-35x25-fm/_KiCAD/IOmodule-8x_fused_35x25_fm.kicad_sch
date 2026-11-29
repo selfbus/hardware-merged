@@ -7488,7 +7488,7 @@
 		(uuid "252413d2-b36b-4006-b281-6d231e7b560f")
 	)
 	(junction
-		(at 88.9 106.68)
+		(at 88.9 123.19)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2cbd4e4d-1133-4a61-839a-e4f233cdcd93")
@@ -7500,7 +7500,7 @@
 		(uuid "33a0cff2-f78d-40d5-b2b0-36f8f403328d")
 	)
 	(junction
-		(at 88.9 121.92)
+		(at 88.9 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "36dc9a0a-178d-4f2a-9cf7-28943ecb63be")
@@ -8043,7 +8043,7 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 106.68) (xy 109.22 106.68)
+			(xy 106.68 123.19) (xy 109.22 123.19)
 		)
 		(stroke
 			(width 0)
@@ -8333,7 +8333,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 121.92) (xy 60.96 121.92)
+			(xy 53.34 106.68) (xy 60.96 106.68)
 		)
 		(stroke
 			(width 0)
@@ -8753,7 +8753,7 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 121.92) (xy 74.93 121.92)
+			(xy 66.04 106.68) (xy 74.93 106.68)
 		)
 		(stroke
 			(width 0)
@@ -8793,7 +8793,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 106.68) (xy 99.06 106.68)
+			(xy 88.9 123.19) (xy 99.06 123.19)
 		)
 		(stroke
 			(width 0)
@@ -8803,7 +8803,7 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 121.92) (xy 109.22 121.92)
+			(xy 106.68 106.68) (xy 109.22 106.68)
 		)
 		(stroke
 			(width 0)
@@ -9023,7 +9023,7 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 121.92) (xy 88.9 121.92)
+			(xy 82.55 106.68) (xy 88.9 106.68)
 		)
 		(stroke
 			(width 0)
@@ -9153,7 +9153,7 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 106.68) (xy 88.9 106.68)
+			(xy 82.55 123.19) (xy 88.9 123.19)
 		)
 		(stroke
 			(width 0)
@@ -9253,7 +9253,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 121.92) (xy 45.72 121.92)
+			(xy 48.26 106.68) (xy 45.72 106.68)
 		)
 		(stroke
 			(width 0)
@@ -9343,7 +9343,7 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 106.68) (xy 74.93 106.68)
+			(xy 66.04 123.19) (xy 74.93 123.19)
 		)
 		(stroke
 			(width 0)
@@ -9413,7 +9413,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 106.68) (xy 60.96 106.68)
+			(xy 53.34 123.19) (xy 60.96 123.19)
 		)
 		(stroke
 			(width 0)
@@ -9493,7 +9493,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 121.92) (xy 99.06 121.92)
+			(xy 88.9 106.68) (xy 99.06 106.68)
 		)
 		(stroke
 			(width 0)
@@ -9573,7 +9573,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 106.68) (xy 45.72 106.68)
+			(xy 48.26 123.19) (xy 45.72 123.19)
 		)
 		(stroke
 			(width 0)
@@ -9771,7 +9771,7 @@
 		)
 		(uuid "1bbeabd5-0fc4-4e82-8621-ae4c913c7e4e")
 	)
-	(label "IO7"
+	(label "IO6"
 		(at 248.92 127 0)
 		(effects
 			(font
@@ -10031,8 +10031,8 @@
 		)
 		(uuid "5f4f6ff0-54f7-4a93-bf68-80cc730e7045")
 	)
-	(label "IO7"
-		(at 109.22 121.92 0)
+	(label "IO6"
+		(at 109.22 106.68 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10132,7 +10132,7 @@
 		(uuid "6f3bc97d-9e35-45db-b7e8-acb7852aa8d4")
 	)
 	(label "IN7"
-		(at 45.72 106.68 180)
+		(at 45.72 123.19 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10181,7 +10181,7 @@
 		)
 		(uuid "7e5a8dbe-a038-4cb1-9142-5e7865ce53ce")
 	)
-	(label "IO6R"
+	(label "IO7R"
 		(at 121.92 176.53 180)
 		(effects
 			(font
@@ -10211,7 +10211,7 @@
 		)
 		(uuid "81b22a82-0c98-4235-aefb-60209316e597")
 	)
-	(label "IO6"
+	(label "IO7"
 		(at 248.92 162.56 0)
 		(effects
 			(font
@@ -10231,7 +10231,7 @@
 		)
 		(uuid "855ecef9-e7b4-4f9f-bbdd-0c82abfe8a12")
 	)
-	(label "IO7R"
+	(label "IO6R"
 		(at 182.88 176.53 0)
 		(effects
 			(font
@@ -10291,8 +10291,8 @@
 		)
 		(uuid "94d76368-0242-4a38-842c-7b68d22e43e4")
 	)
-	(label "IO6R"
-		(at 93.98 106.68 0)
+	(label "IO7R"
+		(at 93.98 123.19 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10561,8 +10561,8 @@
 		)
 		(uuid "d95eab9c-0ff3-46cf-84a6-332c759eff35")
 	)
-	(label "IO7R"
-		(at 93.98 121.92 0)
+	(label "IO6R"
+		(at 93.98 106.68 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10602,7 +10602,7 @@
 		(uuid "dc68a29d-be64-42cb-9612-2857592f79c0")
 	)
 	(label "IN6"
-		(at 45.72 121.92 180)
+		(at 45.72 106.68 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10651,8 +10651,8 @@
 		)
 		(uuid "e68f4832-bf21-4c7e-afca-795d6cea7273")
 	)
-	(label "IO6"
-		(at 109.22 106.68 0)
+	(label "IO7"
+		(at 109.22 123.19 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10854,6 +10854,17 @@
 				)
 			)
 		)
+		(property "Voltage" "33V"
+			(at 63.5 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6f389238-c557-4087-a708-e937ca97e9f9")
 		)
@@ -10868,16 +10879,7 @@
 				)
 			)
 		)
-	
-		(property "Voltage" "33V"
-			(at 63.5 60.96 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 314.96 50.8 0)
@@ -11575,6 +11577,17 @@
 				)
 			)
 		)
+		(property "Voltage" "16V"
+			(at 121.92 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a03fed70-bf03-4ec8-96a9-9ef80bcc8122")
 		)
@@ -11589,16 +11602,7 @@
 				)
 			)
 		)
-	
-		(property "Voltage" "16V"
-			(at 121.92 228.6 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 78.74 137.16 90)
@@ -11620,7 +11624,7 @@
 				)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "1.5k"
 			(at 78.74 137.16 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11663,6 +11667,27 @@
 				)
 			)
 		)
+		(property "Power" "500mW"
+			(at 78.74 139.192 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CRCW08051K50FKEAHP"
+			(at 78.74 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "15ce851e-de95-4bb8-9724-9ef0f49b1e4c")
 		)
@@ -11677,16 +11702,7 @@
 				)
 			)
 		)
-	
-		(property "Power" "125mW"
-			(at 78.74 137.16 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:Polyfuse_Small")
 		(at 63.5 137.16 90)
@@ -11751,6 +11767,17 @@
 				)
 			)
 		)
+		(property "Voltage" "33V"
+			(at 63.5 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "4bf67e6e-8e26-42f3-a1c9-5fbf2b3c84ac")
 		)
@@ -11765,16 +11792,7 @@
 				)
 			)
 		)
-	
-		(property "Voltage" "33V"
-			(at 63.5 137.16 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:Polyfuse_Small")
 		(at 63.5 30.48 90)
@@ -11839,6 +11857,17 @@
 				)
 			)
 		)
+		(property "Voltage" "33V"
+			(at 63.5 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "bde52a6c-86a4-45c0-b973-6234b4321945")
 		)
@@ -11853,16 +11882,7 @@
 				)
 			)
 		)
-	
-		(property "Voltage" "33V"
-			(at 63.5 30.48 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:L")
 		(at 223.52 228.6 270)
@@ -11955,7 +11975,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 109.22 125.73 0)
+		(at 109.22 110.49 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11965,7 +11985,7 @@
 		(dnp no)
 		(uuid "1bb2fbb4-bb41-4501-a7d5-7e4b2021b4fc")
 		(property "Reference" "R54"
-			(at 111.252 125.73 90)
+			(at 111.252 110.49 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11975,7 +11995,7 @@
 			)
 		)
 		(property "Value" "8.2k"
-			(at 109.22 125.73 90)
+			(at 109.22 110.49 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11985,7 +12005,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 109.22 125.73 0)
+			(at 109.22 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11996,7 +12016,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 109.22 125.73 0)
+			(at 109.22 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12007,7 +12027,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 109.22 125.73 0)
+			(at 109.22 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12018,7 +12038,18 @@
 			)
 		)
 		(property "Bemerkung" "Nur bei RP2354A Stepping A2 bestücken (Erratum RP2350-E9)"
-			(at 109.22 125.73 0)
+			(at 109.22 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power" "100mW"
+			(at 109.22 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12042,16 +12073,7 @@
 				)
 			)
 		)
-	
-		(property "Power" "100mW"
-			(at 109.22 125.73 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:FerriteBead_Small")
 		(at 50.8 76.2 90)
@@ -12430,6 +12452,17 @@
 				)
 			)
 		)
+		(property "Voltage" "16V"
+			(at 91.44 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "dc3b5888-0cfe-4e4c-8828-e74266ce8fa0")
 		)
@@ -12444,16 +12477,7 @@
 				)
 			)
 		)
-	
-		(property "Voltage" "16V"
-			(at 91.44 228.6 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 142.24 232.41 0)
@@ -12595,6 +12619,17 @@
 				)
 			)
 		)
+		(property "Power" "100mW"
+			(at 102.87 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "b4a764a0-544b-4dac-ad0e-d1f66f2f32fe")
 		)
@@ -12609,16 +12644,7 @@
 				)
 			)
 		)
-	
-		(property "Power" "100mW"
-			(at 102.87 91.44 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 304.8 124.46 90)
@@ -12683,6 +12709,17 @@
 				)
 			)
 		)
+		(property "Power" "100mW"
+			(at 304.8 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9d42217b-60f5-4d52-8ecd-433fc797eedb")
 		)
@@ -12697,16 +12734,7 @@
 				)
 			)
 		)
-	
-		(property "Power" "100mW"
-			(at 304.8 124.46 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 281.94 228.6 90)
@@ -12771,6 +12799,17 @@
 				)
 			)
 		)
+		(property "Power" "100mW"
+			(at 281.94 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "5cce8386-eb20-4af2-9133-fff4822e6373")
 		)
@@ -12785,16 +12824,7 @@
 				)
 			)
 		)
-	
-		(property "Power" "100mW"
-			(at 281.94 228.6 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 109.22 144.78 0)
@@ -12951,7 +12981,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 102.87 121.92 90)
+		(at 102.87 106.68 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12961,7 +12991,7 @@
 		(dnp no)
 		(uuid "369c0d55-8fcd-4d01-8006-b595ba6f95e7")
 		(property "Reference" "R4"
-			(at 102.87 119.888 90)
+			(at 102.87 104.648 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12971,7 +13001,7 @@
 			)
 		)
 		(property "Value" "100R"
-			(at 102.87 121.92 90)
+			(at 102.87 106.68 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12981,7 +13011,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 102.87 121.92 0)
+			(at 102.87 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12992,7 +13022,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 102.87 121.92 0)
+			(at 102.87 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13003,7 +13033,18 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 102.87 121.92 0)
+			(at 102.87 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power" "100mW"
+			(at 102.87 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13027,16 +13068,7 @@
 				)
 			)
 		)
-	
-		(property "Power" "100mW"
-			(at 102.87 121.92 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
 		(at 121.92 224.79 0)
@@ -13340,6 +13372,28 @@
 				)
 			)
 		)
+		(property "Power" "500mW"
+			(at 88.9 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "3.3V"
+			(at 88.9 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0ffccf7d-1ae2-4027-9766-0720160c7f72")
 		)
@@ -13354,25 +13408,7 @@
 				)
 			)
 		)
-	
-		(property "Power" "500mW"
-			(at 88.9 80.01 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage" "3.3V"
-			(at 88.9 80.01 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:Polyfuse_Small")
 		(at 74.93 195.58 90)
@@ -13437,6 +13473,17 @@
 				)
 			)
 		)
+		(property "Voltage" "33V"
+			(at 74.93 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5214df19-52ff-4ddb-99e7-8c46ebf0bf6c")
 		)
@@ -13451,16 +13498,7 @@
 				)
 			)
 		)
-	
-		(property "Voltage" "33V"
-			(at 74.93 195.58 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 109.22 140.97 0)
@@ -13536,6 +13574,17 @@
 				)
 			)
 		)
+		(property "Power" "100mW"
+			(at 109.22 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7306e6ff-6077-48fb-8dc9-e796a7dde68c")
 		)
@@ -13550,16 +13599,7 @@
 				)
 			)
 		)
-	
-		(property "Power" "100mW"
-			(at 109.22 140.97 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 109.22 68.58 0)
@@ -13658,7 +13698,7 @@
 				)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "1.5k"
 			(at 78.74 76.2 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13701,6 +13741,27 @@
 				)
 			)
 		)
+		(property "Power" "500mW"
+			(at 78.74 78.232 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CRCW08051K50FKEAHP"
+			(at 78.74 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "fba84596-36c6-42f4-8431-5e4a04f3aa94")
 		)
@@ -13715,19 +13776,10 @@
 				)
 			)
 		)
-	
-		(property "Power" "125mW"
-			(at 78.74 76.2 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:R")
-		(at 109.22 110.49 0)
+		(at 109.22 127 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13737,7 +13789,7 @@
 		(dnp no)
 		(uuid "43a829cc-4511-4452-8f85-9a446c5af4d6")
 		(property "Reference" "R53"
-			(at 111.252 110.49 90)
+			(at 111.252 127 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13747,7 +13799,7 @@
 			)
 		)
 		(property "Value" "8.2k"
-			(at 109.22 110.49 90)
+			(at 109.22 127 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13757,7 +13809,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 109.22 110.49 0)
+			(at 109.22 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13768,7 +13820,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 109.22 110.49 0)
+			(at 109.22 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13779,7 +13831,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 109.22 110.49 0)
+			(at 109.22 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13790,7 +13842,18 @@
 			)
 		)
 		(property "Bemerkung" "Nur bei RP2354A Stepping A2 bestücken (Erratum RP2350-E9)"
-			(at 109.22 110.49 0)
+			(at 109.22 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power" "100mW"
+			(at 109.22 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13814,16 +13877,7 @@
 				)
 			)
 		)
-	
-		(property "Power" "100mW"
-			(at 109.22 110.49 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:+1V1")
 		(at 229.87 228.6 0)
@@ -13903,7 +13957,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 109.22 114.3 0)
+		(at 109.22 130.81 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13913,7 +13967,7 @@
 		(dnp no)
 		(uuid "4427ba2c-b0dd-4d61-a8d7-2b75d1a9ee74")
 		(property "Reference" "#PWR057"
-			(at 109.22 120.65 0)
+			(at 109.22 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13924,7 +13978,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 109.22 118.11 0)
+			(at 109.22 134.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13934,7 +13988,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 109.22 114.3 0)
+			(at 109.22 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13945,7 +13999,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 109.22 114.3 0)
+			(at 109.22 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13956,7 +14010,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 109.22 114.3 0)
+			(at 109.22 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13980,7 +14034,7 @@
 	)
 	(symbol
 		(lib_id "Device:D_Zener")
-		(at 88.9 125.73 270)
+		(at 88.9 110.49 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13990,7 +14044,7 @@
 		(dnp no)
 		(uuid "443cf6c3-da82-401c-8a5d-a75c99f214fc")
 		(property "Reference" "D34"
-			(at 91.44 125.73 0)
+			(at 91.44 110.49 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14000,7 +14054,7 @@
 			)
 		)
 		(property "Value" "DDZ9684"
-			(at 86.36 125.73 0)
+			(at 86.36 110.49 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14010,7 +14064,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 88.9 125.73 0)
+			(at 88.9 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14021,7 +14075,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 88.9 125.73 0)
+			(at 88.9 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14032,7 +14086,29 @@
 			)
 		)
 		(property "Description" "Zener diode"
-			(at 88.9 125.73 0)
+			(at 88.9 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power" "500mW"
+			(at 88.9 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "3.3V"
+			(at 88.9 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14056,28 +14132,10 @@
 				)
 			)
 		)
-	
-		(property "Power" "500mW"
-			(at 88.9 125.73 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage" "3.3V"
-			(at 88.9 125.73 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:GND")
-		(at 88.9 114.3 0)
+		(at 88.9 130.81 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14087,7 +14145,7 @@
 		(dnp no)
 		(uuid "44fbf404-96d5-4f07-a465-3d62c6e784e1")
 		(property "Reference" "#PWR06"
-			(at 88.9 120.65 0)
+			(at 88.9 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14098,7 +14156,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 88.9 118.11 0)
+			(at 88.9 134.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14108,7 +14166,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 88.9 114.3 0)
+			(at 88.9 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14119,7 +14177,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 88.9 114.3 0)
+			(at 88.9 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14130,7 +14188,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 88.9 114.3 0)
+			(at 88.9 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14218,6 +14276,17 @@
 				)
 			)
 		)
+		(property "Voltage" "16V"
+			(at 330.2 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "d02a600d-c1f6-497c-97e2-6394542b17dd")
 		)
@@ -14232,16 +14301,7 @@
 				)
 			)
 		)
-	
-		(property "Voltage" "16V"
-			(at 330.2 45.72 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:D_Zener")
 		(at 88.9 64.77 270)
@@ -14306,6 +14366,28 @@
 				)
 			)
 		)
+		(property "Power" "500mW"
+			(at 88.9 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "3.3V"
+			(at 88.9 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2a53dcab-f1aa-45a0-a192-703cb11b4617")
 		)
@@ -14320,25 +14402,7 @@
 				)
 			)
 		)
-	
-		(property "Power" "500mW"
-			(at 88.9 64.77 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage" "3.3V"
-			(at 88.9 64.77 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:+3V3")
 		(at 132.08 171.45 0)
@@ -14491,6 +14555,17 @@
 				)
 			)
 		)
+		(property "Power" "100mW"
+			(at 109.22 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "ae5eb062-3923-471a-9e8b-381eab824003")
 		)
@@ -14505,16 +14580,7 @@
 				)
 			)
 		)
-	
-		(property "Power" "100mW"
-			(at 109.22 95.25 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:+3V3")
 		(at 193.04 219.71 0)
@@ -14658,6 +14724,17 @@
 				)
 			)
 		)
+		(property "Voltage" "10V"
+			(at 40.64 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "9d9f8759-1354-469d-8bff-80f144319c5d")
 		)
@@ -14672,16 +14749,7 @@
 				)
 			)
 		)
-	
-		(property "Voltage" "10V"
-			(at 40.64 228.6 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:+3V3")
 		(at 30.48 224.79 0)
@@ -14931,7 +14999,7 @@
 	)
 	(symbol
 		(lib_id "Device:Polyfuse_Small")
-		(at 63.5 121.92 90)
+		(at 63.5 106.68 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14941,7 +15009,7 @@
 		(dnp no)
 		(uuid "50e5f551-a748-4318-8503-14b55d69549c")
 		(property "Reference" "F19"
-			(at 63.5 123.825 90)
+			(at 63.5 108.585 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14951,7 +15019,7 @@
 			)
 		)
 		(property "Value" "BSMD0805-005-33V"
-			(at 63.5 120.015 90)
+			(at 63.5 104.775 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14961,7 +15029,7 @@
 			)
 		)
 		(property "Footprint" "Fuse:Fuse_0805_2012Metric"
-			(at 63.5 121.92 0)
+			(at 63.5 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14972,7 +15040,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 63.5 121.92 0)
+			(at 63.5 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14983,7 +15051,18 @@
 			)
 		)
 		(property "Description" "Resettable fuse, polymeric positive temperature coefficient, small symbol"
-			(at 63.5 121.92 0)
+			(at 63.5 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "33V"
+			(at 63.5 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15007,16 +15086,7 @@
 				)
 			)
 		)
-	
-		(property "Voltage" "33V"
-			(at 63.5 121.92 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 109.22 99.06 0)
@@ -15580,6 +15650,28 @@
 				)
 			)
 		)
+		(property "Power" "500mW"
+			(at 88.9 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "3.3V"
+			(at 88.9 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "1030ba08-4100-4888-a799-1b7f1aaafff0")
 		)
@@ -15594,25 +15686,7 @@
 				)
 			)
 		)
-	
-		(property "Power" "500mW"
-			(at 88.9 49.53 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage" "3.3V"
-			(at 88.9 49.53 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x02")
 		(at 370.84 172.72 0)
@@ -15919,6 +15993,17 @@
 				)
 			)
 		)
+		(property "Voltage" "16V"
+			(at 60.96 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "9ca26678-8ca4-4586-ae21-4578c5600340")
 		)
@@ -15933,16 +16018,7 @@
 				)
 			)
 		)
-	
-		(property "Voltage" "16V"
-			(at 60.96 228.6 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 162.56 228.6 0)
@@ -16009,6 +16085,17 @@
 				)
 			)
 		)
+		(property "Voltage" "16V"
+			(at 162.56 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "44420f13-ac0f-449a-937d-c2533235f4d7")
 		)
@@ -16023,16 +16110,7 @@
 				)
 			)
 		)
-	
-		(property "Voltage" "16V"
-			(at 162.56 228.6 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 177.8 199.39 0)
@@ -16097,6 +16175,17 @@
 				)
 			)
 		)
+		(property "Power" "125mW"
+			(at 177.8 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "77c58c2e-4668-4732-a02d-0b4f1427b4de")
 		)
@@ -16111,19 +16200,10 @@
 				)
 			)
 		)
-	
-		(property "Power" "125mW"
-			(at 177.8 199.39 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:D_Zener")
-		(at 88.9 110.49 270)
+		(at 88.9 127 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16133,7 +16213,7 @@
 		(dnp no)
 		(uuid "70d51818-a8ce-41c6-b8f3-3f0fa0040e50")
 		(property "Reference" "D32"
-			(at 91.44 110.49 0)
+			(at 91.44 127 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16143,7 +16223,7 @@
 			)
 		)
 		(property "Value" "DDZ9684"
-			(at 86.36 110.49 0)
+			(at 86.36 127 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16153,7 +16233,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 88.9 110.49 0)
+			(at 88.9 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16164,7 +16244,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 88.9 110.49 0)
+			(at 88.9 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16175,7 +16255,29 @@
 			)
 		)
 		(property "Description" "Zener diode"
-			(at 88.9 110.49 0)
+			(at 88.9 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power" "500mW"
+			(at 88.9 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "3.3V"
+			(at 88.9 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16199,25 +16301,7 @@
 				)
 			)
 		)
-	
-		(property "Power" "500mW"
-			(at 88.9 110.49 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage" "3.3V"
-			(at 88.9 110.49 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:+3V3")
 		(at 365.76 127 90)
@@ -16361,6 +16445,17 @@
 				)
 			)
 		)
+		(property "Voltage" "50V"
+			(at 260.35 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2054486f-d048-4c5e-8ee8-6db8302b4b75")
 		)
@@ -16375,16 +16470,7 @@
 				)
 			)
 		)
-	
-		(property "Voltage" "50V"
-			(at 260.35 233.68 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Memory_NVRAM:FM24C64B")
 		(at 302.26 45.72 0)
@@ -16788,6 +16874,17 @@
 				)
 			)
 		)
+		(property "Power" "125mW"
+			(at 185.42 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "3e818394-658b-4fd7-ab30-e25438366243")
 		)
@@ -16802,16 +16899,7 @@
 				)
 			)
 		)
-	
-		(property "Power" "125mW"
-			(at 185.42 120.65 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x03")
 		(at 370.84 78.74 0)
@@ -16960,6 +17048,17 @@
 				)
 			)
 		)
+		(property "Voltage" "16V"
+			(at 50.8 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "2c5a6aed-d36a-4188-aafa-aee79eedb25f")
 		)
@@ -16974,16 +17073,7 @@
 				)
 			)
 		)
-	
-		(property "Voltage" "16V"
-			(at 50.8 228.6 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:+3V3")
 		(at 302.26 165.1 0)
@@ -17125,6 +17215,17 @@
 				)
 			)
 		)
+		(property "Power" "100mW"
+			(at 193.04 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "52241324-7356-4424-bb0a-4897cb49a8c9")
 		)
@@ -17139,16 +17240,7 @@
 				)
 			)
 		)
-	
-		(property "Power" "100mW"
-			(at 193.04 223.52 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:Polyfuse_Small")
 		(at 63.5 45.72 90)
@@ -17213,6 +17305,17 @@
 				)
 			)
 		)
+		(property "Voltage" "33V"
+			(at 63.5 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6e22eb3c-c010-43b1-8630-29a3755eba36")
 		)
@@ -17227,16 +17330,7 @@
 				)
 			)
 		)
-	
-		(property "Voltage" "33V"
-			(at 63.5 45.72 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 88.9 68.58 0)
@@ -17378,6 +17472,17 @@
 				)
 			)
 		)
+		(property "Voltage" "33V"
+			(at 63.5 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "52fce8e2-70c8-45b5-b97a-b90c8e957110")
 		)
@@ -17392,16 +17497,7 @@
 				)
 			)
 		)
-	
-		(property "Voltage" "33V"
-			(at 63.5 76.2 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 203.2 233.68 0)
@@ -17468,6 +17564,17 @@
 				)
 			)
 		)
+		(property "Voltage" "10V"
+			(at 203.2 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0713c679-f3f4-4dff-a3d5-3d23b6aafe79")
 		)
@@ -17482,16 +17589,7 @@
 				)
 			)
 		)
-	
-		(property "Voltage" "10V"
-			(at 203.2 233.68 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 30.48 232.41 0)
@@ -17571,7 +17669,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 102.87 106.68 90)
+		(at 102.87 123.19 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17581,7 +17679,7 @@
 		(dnp no)
 		(uuid "84bf8028-c5e8-4bec-834d-83f5fad07e69")
 		(property "Reference" "R2"
-			(at 102.87 104.648 90)
+			(at 102.87 121.158 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17591,7 +17689,7 @@
 			)
 		)
 		(property "Value" "100R"
-			(at 102.87 106.68 90)
+			(at 102.87 123.19 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17601,7 +17699,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 102.87 106.68 0)
+			(at 102.87 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17612,7 +17710,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 102.87 106.68 0)
+			(at 102.87 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17623,7 +17721,18 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 102.87 106.68 0)
+			(at 102.87 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power" "100mW"
+			(at 102.87 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17647,16 +17756,7 @@
 				)
 			)
 		)
-	
-		(property "Power" "100mW"
-			(at 102.87 106.68 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 109.22 53.34 0)
@@ -17755,7 +17855,7 @@
 				)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "1.5k"
 			(at 78.74 60.96 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17798,6 +17898,27 @@
 				)
 			)
 		)
+		(property "Power" "500mW"
+			(at 78.74 62.992 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CRCW08051K50FKEAHP"
+			(at 78.74 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2bb79674-93ad-460d-a7e1-6016c8337409")
 		)
@@ -17812,16 +17933,7 @@
 				)
 			)
 		)
-	
-		(property "Power" "125mW"
-			(at 78.74 60.96 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:+3V3")
 		(at 69.85 195.58 90)
@@ -17965,6 +18077,17 @@
 				)
 			)
 		)
+		(property "Voltage" "10V"
+			(at 30.48 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "e6eedc2c-18ec-4c45-8e37-2f4bfa392301")
 		)
@@ -17979,16 +18102,7 @@
 				)
 			)
 		)
-	
-		(property "Voltage" "10V"
-			(at 30.48 228.6 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 88.9 144.78 0)
@@ -18068,7 +18182,7 @@
 	)
 	(symbol
 		(lib_id "Device:FerriteBead_Small")
-		(at 50.8 106.68 90)
+		(at 50.8 123.19 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18078,7 +18192,7 @@
 		(dnp no)
 		(uuid "8e4f8cde-9794-4f7a-9615-c16e91ccb043")
 		(property "Reference" "FB4"
-			(at 49.53 104.775 0)
+			(at 49.53 121.285 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18089,7 +18203,7 @@
 			)
 		)
 		(property "Value" "1.5k@100MHz"
-			(at 52.07 104.775 0)
+			(at 52.07 121.285 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18100,7 +18214,7 @@
 			)
 		)
 		(property "Footprint" "Inductor_SMD:L_0805_2012Metric"
-			(at 50.8 106.68 0)
+			(at 50.8 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18111,7 +18225,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 50.8 106.68 0)
+			(at 50.8 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18122,7 +18236,7 @@
 			)
 		)
 		(property "Description" "Ferrite bead, small symbol"
-			(at 50.8 106.68 0)
+			(at 50.8 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18149,7 +18263,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 109.22 129.54 0)
+		(at 109.22 114.3 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18159,7 +18273,7 @@
 		(dnp no)
 		(uuid "8e96c6a4-7f18-4dbd-82aa-af9c3fad4bf4")
 		(property "Reference" "#PWR058"
-			(at 109.22 135.89 0)
+			(at 109.22 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18170,7 +18284,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 109.22 133.35 0)
+			(at 109.22 118.11 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18180,7 +18294,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 109.22 129.54 0)
+			(at 109.22 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18191,7 +18305,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 109.22 129.54 0)
+			(at 109.22 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18202,7 +18316,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 109.22 129.54 0)
+			(at 109.22 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18288,6 +18402,17 @@
 				)
 			)
 		)
+		(property "Power" "125mW"
+			(at 175.26 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "aeabb28c-26a7-4ac6-9492-d92cdc532d61")
 		)
@@ -18302,16 +18427,7 @@
 				)
 			)
 		)
-	
-		(property "Power" "125mW"
-			(at 175.26 127 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 302.26 53.34 0)
@@ -18464,6 +18580,17 @@
 				)
 			)
 		)
+		(property "Power" "100mW"
+			(at 109.22 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "602ebef1-604c-4a5e-986a-cc6f9d03cbf1")
 		)
@@ -18478,16 +18605,7 @@
 				)
 			)
 		)
-	
-		(property "Power" "100mW"
-			(at 109.22 80.01 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:+3V3")
 		(at 365.76 96.52 90)
@@ -18706,6 +18824,28 @@
 				)
 			)
 		)
+		(property "Power" "500mW"
+			(at 88.9 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "3.3V"
+			(at 88.9 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "47c8ce35-b6aa-4f6d-bfe2-6d24698cb176")
 		)
@@ -18720,25 +18860,7 @@
 				)
 			)
 		)
-	
-		(property "Power" "500mW"
-			(at 88.9 140.97 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage" "3.3V"
-			(at 88.9 140.97 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 109.22 38.1 0)
@@ -18957,6 +19079,17 @@
 				)
 			)
 		)
+		(property "Power" "100mW"
+			(at 102.87 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "008ab93c-bef5-4194-aa94-de57cc0215d1")
 		)
@@ -18971,16 +19104,7 @@
 				)
 			)
 		)
-	
-		(property "Power" "100mW"
-			(at 102.87 45.72 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 102.87 76.2 90)
@@ -19045,6 +19169,17 @@
 				)
 			)
 		)
+		(property "Power" "100mW"
+			(at 102.87 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "03c84c71-2cd1-4968-8cf0-2b4a77567a4e")
 		)
@@ -19059,16 +19194,7 @@
 				)
 			)
 		)
-	
-		(property "Power" "100mW"
-			(at 102.87 76.2 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:+3V3")
 		(at 215.9 99.06 0)
@@ -19210,6 +19336,17 @@
 				)
 			)
 		)
+		(property "Power" "125mW"
+			(at 279.4 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "6ee80e12-fa9e-400e-8b0e-7292a8ffc2f5")
 		)
@@ -19224,16 +19361,7 @@
 				)
 			)
 		)
-	
-		(property "Power" "125mW"
-			(at 279.4 40.64 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 365.76 203.2 270)
@@ -19386,6 +19514,17 @@
 				)
 			)
 		)
+		(property "Power" "100mW"
+			(at 109.22 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "dfbb2cd8-9d57-420e-b1cd-6eba16ea358c")
 		)
@@ -19400,16 +19539,7 @@
 				)
 			)
 		)
-	
-		(property "Power" "100mW"
-			(at 109.22 34.29 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x02")
 		(at 370.84 187.96 0)
@@ -19510,7 +19640,7 @@
 				)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "1.5k"
 			(at 78.74 91.44 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19553,6 +19683,27 @@
 				)
 			)
 		)
+		(property "Power" "500mW"
+			(at 78.74 93.472 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CRCW08051K50FKEAHP"
+			(at 78.74 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "75630c4c-0a89-4766-a0ad-a88f385ba933")
 		)
@@ -19567,16 +19718,7 @@
 				)
 			)
 		)
-	
-		(property "Power" "125mW"
-			(at 78.74 91.44 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 78.74 45.72 90)
@@ -19598,7 +19740,7 @@
 				)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "1.5k"
 			(at 78.74 45.72 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19641,6 +19783,27 @@
 				)
 			)
 		)
+		(property "Power" "500mW"
+			(at 78.74 47.752 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CRCW08051K50FKEAHP"
+			(at 78.74 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "71d55f6b-fa83-4f94-90fa-5e5f8914bd8c")
 		)
@@ -19655,16 +19818,7 @@
 				)
 			)
 		)
-	
-		(property "Power" "125mW"
-			(at 78.74 45.72 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:Polyfuse_Small")
 		(at 63.5 91.44 90)
@@ -19729,6 +19883,17 @@
 				)
 			)
 		)
+		(property "Voltage" "33V"
+			(at 63.5 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c48a71e3-bfc0-4ad0-84fd-3e8a4959ea50")
 		)
@@ -19743,16 +19908,7 @@
 				)
 			)
 		)
-	
-		(property "Voltage" "33V"
-			(at 63.5 91.44 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:+3V3")
 		(at 311.15 124.46 0)
@@ -19832,7 +19988,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 78.74 121.92 90)
+		(at 78.74 106.68 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19842,7 +19998,7 @@
 		(dnp no)
 		(uuid "b1f0d79b-4ad4-42b4-b0dc-7ca55564dbec")
 		(property "Reference" "R42"
-			(at 78.74 119.888 90)
+			(at 78.74 104.648 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19851,8 +20007,8 @@
 				)
 			)
 		)
-		(property "Value" "1k"
-			(at 78.74 121.92 90)
+		(property "Value" "1.5k"
+			(at 78.74 106.68 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19862,7 +20018,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 78.74 121.92 0)
+			(at 78.74 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19873,7 +20029,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 78.74 121.92 0)
+			(at 78.74 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19884,7 +20040,28 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 78.74 121.92 0)
+			(at 78.74 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power" "500mW"
+			(at 78.74 108.712 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CRCW08051K50FKEAHP"
+			(at 78.74 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19908,16 +20085,7 @@
 				)
 			)
 		)
-	
-		(property "Power" "125mW"
-			(at 78.74 121.92 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 102.87 60.96 90)
@@ -19982,6 +20150,17 @@
 				)
 			)
 		)
+		(property "Power" "100mW"
+			(at 102.87 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "a7a4d9ac-2bb7-4f1d-8000-0748fde82c17")
 		)
@@ -19996,19 +20175,10 @@
 				)
 			)
 		)
-	
-		(property "Power" "100mW"
-			(at 102.87 60.96 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:Polyfuse_Small")
-		(at 63.5 106.68 90)
+		(at 63.5 123.19 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20018,7 +20188,7 @@
 		(dnp no)
 		(uuid "b73e6a29-c61b-489f-afe0-8057c183df17")
 		(property "Reference" "F18"
-			(at 63.5 108.585 90)
+			(at 63.5 125.095 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20028,7 +20198,7 @@
 			)
 		)
 		(property "Value" "BSMD0805-005-33V"
-			(at 63.5 104.775 90)
+			(at 63.5 121.285 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20038,7 +20208,7 @@
 			)
 		)
 		(property "Footprint" "Fuse:Fuse_0805_2012Metric"
-			(at 63.5 106.68 0)
+			(at 63.5 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20049,7 +20219,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 63.5 106.68 0)
+			(at 63.5 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20060,7 +20230,18 @@
 			)
 		)
 		(property "Description" "Resettable fuse, polymeric positive temperature coefficient, small symbol"
-			(at 63.5 106.68 0)
+			(at 63.5 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "33V"
+			(at 63.5 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20084,16 +20265,7 @@
 				)
 			)
 		)
-	
-		(property "Voltage" "33V"
-			(at 63.5 106.68 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 71.12 228.6 0)
@@ -20160,6 +20332,17 @@
 				)
 			)
 		)
+		(property "Voltage" "16V"
+			(at 71.12 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "77ea94f0-5356-4d61-a675-2514c78e0216")
 		)
@@ -20174,19 +20357,10 @@
 				)
 			)
 		)
-	
-		(property "Voltage" "16V"
-			(at 71.12 228.6 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:GND")
-		(at 88.9 129.54 0)
+		(at 88.9 114.3 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20196,7 +20370,7 @@
 		(dnp no)
 		(uuid "bd42e1e6-2eef-4888-871d-ce797b0bb144")
 		(property "Reference" "#PWR07"
-			(at 88.9 135.89 0)
+			(at 88.9 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20207,7 +20381,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 88.9 133.35 0)
+			(at 88.9 118.11 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20217,7 +20391,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 88.9 129.54 0)
+			(at 88.9 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20228,7 +20402,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 88.9 129.54 0)
+			(at 88.9 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20239,7 +20413,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 88.9 129.54 0)
+			(at 88.9 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20325,6 +20499,17 @@
 				)
 			)
 		)
+		(property "Power" "125mW"
+			(at 167.64 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "60b9bc8c-5507-40cd-b9e9-34dcd06ad990")
 		)
@@ -20339,19 +20524,10 @@
 				)
 			)
 		)
-	
-		(property "Power" "125mW"
-			(at 167.64 199.39 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:R")
-		(at 78.74 106.68 90)
+		(at 78.74 123.19 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20361,7 +20537,7 @@
 		(dnp no)
 		(uuid "bdf7abda-d0ec-42f5-b860-2f69088c4bb7")
 		(property "Reference" "R41"
-			(at 78.74 104.648 90)
+			(at 78.74 121.158 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20370,8 +20546,8 @@
 				)
 			)
 		)
-		(property "Value" "1k"
-			(at 78.74 106.68 90)
+		(property "Value" "1.5k"
+			(at 78.74 123.19 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20381,7 +20557,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 78.74 106.68 0)
+			(at 78.74 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20392,7 +20568,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 78.74 106.68 0)
+			(at 78.74 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20403,7 +20579,28 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 78.74 106.68 0)
+			(at 78.74 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power" "500mW"
+			(at 78.74 125.222 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CRCW08051K50FKEAHP"
+			(at 78.74 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20427,16 +20624,7 @@
 				)
 			)
 		)
-	
-		(property "Power" "125mW"
-			(at 78.74 106.68 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x02")
 		(at 370.84 96.52 0)
@@ -20582,6 +20770,17 @@
 				)
 			)
 		)
+		(property "Voltage" "16V"
+			(at 152.4 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "34b5ea19-7ae6-4fd5-8f60-9cd0bffc3988")
 		)
@@ -20596,16 +20795,7 @@
 				)
 			)
 		)
-	
-		(property "Voltage" "16V"
-			(at 152.4 228.6 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 102.87 137.16 90)
@@ -20670,6 +20860,17 @@
 				)
 			)
 		)
+		(property "Power" "100mW"
+			(at 102.87 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8294199a-b8b9-4733-a35d-d644f266d79b")
 		)
@@ -20684,16 +20885,7 @@
 				)
 			)
 		)
-	
-		(property "Power" "100mW"
-			(at 102.87 137.16 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
 		(at 203.2 229.87 0)
@@ -20989,6 +21181,28 @@
 				)
 			)
 		)
+		(property "Power" "500mW"
+			(at 88.9 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "3.3V"
+			(at 88.9 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "097acba6-68ee-4f60-ac0d-acc556385e3e")
 		)
@@ -21003,25 +21217,7 @@
 				)
 			)
 		)
-	
-		(property "Power" "500mW"
-			(at 88.9 34.29 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage" "3.3V"
-			(at 88.9 34.29 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Diode:BAT54C")
 		(at 93.98 176.53 180)
@@ -21172,6 +21368,17 @@
 				)
 			)
 		)
+		(property "Voltage" "16V"
+			(at 111.76 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "bbb964fe-d5c2-4dfb-b68a-e6883928ff6a")
 		)
@@ -21186,16 +21393,7 @@
 				)
 			)
 		)
-	
-		(property "Voltage" "16V"
-			(at 111.76 228.6 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:+3V3")
 		(at 302.26 38.1 0)
@@ -21456,7 +21654,7 @@
 				)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "1.5k"
 			(at 78.74 30.48 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21499,6 +21697,27 @@
 				)
 			)
 		)
+		(property "Power" "500mW"
+			(at 78.74 32.512 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CRCW08051K50FKEAHP"
+			(at 78.74 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "9e435126-3086-4cc5-946d-ab03ca775c96")
 		)
@@ -21513,16 +21732,7 @@
 				)
 			)
 		)
-	
-		(property "Power" "125mW"
-			(at 78.74 30.48 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 88.9 38.1 0)
@@ -21743,6 +21953,17 @@
 				)
 			)
 		)
+		(property "Voltage" "50V"
+			(at 275.59 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "199c6d06-f21b-4166-accb-8d658b7a882d")
 		)
@@ -21757,16 +21978,7 @@
 				)
 			)
 		)
-	
-		(property "Voltage" "50V"
-			(at 275.59 233.68 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 275.59 237.49 0)
@@ -22141,6 +22353,17 @@
 				)
 			)
 		)
+		(property "Voltage" "16V"
+			(at 101.6 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f8fbe76a-e75e-4998-a215-135a4ac2060c")
 		)
@@ -22155,16 +22378,7 @@
 				)
 			)
 		)
-	
-		(property "Voltage" "16V"
-			(at 101.6 228.6 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x10")
 		(at 35.56 180.34 0)
@@ -22332,6 +22546,17 @@
 				)
 			)
 		)
+		(property "Power" "125mW"
+			(at 157.48 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "bf186190-acb4-46b5-a3a5-ad809f6ac512")
 		)
@@ -22346,19 +22571,10 @@
 				)
 			)
 		)
-	
-		(property "Power" "125mW"
-			(at 157.48 199.39 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:FerriteBead_Small")
-		(at 50.8 121.92 90)
+		(at 50.8 106.68 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -22368,7 +22584,7 @@
 		(dnp no)
 		(uuid "e2ee6541-1a68-4344-828c-431405e0d12a")
 		(property "Reference" "FB5"
-			(at 49.53 120.015 0)
+			(at 49.53 104.775 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22379,7 +22595,7 @@
 			)
 		)
 		(property "Value" "1.5k@100MHz"
-			(at 52.07 120.015 0)
+			(at 52.07 104.775 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22390,7 +22606,7 @@
 			)
 		)
 		(property "Footprint" "Inductor_SMD:L_0805_2012Metric"
-			(at 50.8 121.92 0)
+			(at 50.8 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22401,7 +22617,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 50.8 121.92 0)
+			(at 50.8 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22412,7 +22628,7 @@
 			)
 		)
 		(property "Description" "Ferrite bead, small symbol"
-			(at 50.8 121.92 0)
+			(at 50.8 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22501,6 +22717,17 @@
 				)
 			)
 		)
+		(property "Power" "125mW"
+			(at 271.78 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "fe89ced0-0e38-4cbd-8390-b28bb6328d91")
 		)
@@ -22515,16 +22742,7 @@
 				)
 			)
 		)
-	
-		(property "Power" "125mW"
-			(at 271.78 40.64 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "RP2350:RP2354A")
 		(at 220.98 149.86 0)
@@ -22905,6 +23123,17 @@
 				)
 			)
 		)
+		(property "Voltage" "16V"
+			(at 81.28 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "7bebfdc2-d75c-4664-8322-40d42966905c")
 		)
@@ -22919,16 +23148,7 @@
 				)
 			)
 		)
-	
-		(property "Voltage" "16V"
-			(at 81.28 228.6 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 365.76 157.48 270)
@@ -23149,6 +23369,17 @@
 				)
 			)
 		)
+		(property "Voltage" "10V"
+			(at 142.24 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "dfe7a7c9-df09-42af-a9bb-da37ed6b7890")
 		)
@@ -23163,16 +23394,7 @@
 				)
 			)
 		)
-	
-		(property "Voltage" "10V"
-			(at 142.24 228.6 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:FerriteBead_Small")
 		(at 50.8 91.44 90)
@@ -23395,6 +23617,17 @@
 				)
 			)
 		)
+		(property "Power" "100mW"
+			(at 102.87 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "aa1afe6b-80b1-4517-9de9-484c6278a62d")
 		)
@@ -23409,16 +23642,7 @@
 				)
 			)
 		)
-	
-		(property "Power" "100mW"
-			(at 102.87 30.48 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 109.22 64.77 0)
@@ -23494,6 +23718,17 @@
 				)
 			)
 		)
+		(property "Power" "100mW"
+			(at 109.22 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "40e2c886-f574-4d1f-9b0f-f6a24127667b")
 		)
@@ -23508,16 +23743,7 @@
 				)
 			)
 		)
-	
-		(property "Power" "100mW"
-			(at 109.22 64.77 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 220.98 198.12 0)
@@ -23751,6 +23977,17 @@
 				)
 			)
 		)
+		(property "Power" "100mW"
+			(at 109.22 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a90297c6-89fb-4fe1-be35-83e616006e24")
 		)
@@ -23765,16 +24002,7 @@
 				)
 			)
 		)
-	
-		(property "Power" "100mW"
-			(at 109.22 49.53 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:+3V3")
 		(at 185.42 116.84 0)
@@ -23918,6 +24146,17 @@
 				)
 			)
 		)
+		(property "Voltage" "16V"
+			(at 172.72 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "fbf64fa5-ce75-4173-b59d-34fa2ad8947b")
 		)
@@ -23932,16 +24171,7 @@
 				)
 			)
 		)
-	
-		(property "Voltage" "16V"
-			(at 172.72 228.6 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:D_Zener")
 		(at 88.9 95.25 270)
@@ -24006,6 +24236,28 @@
 				)
 			)
 		)
+		(property "Power" "500mW"
+			(at 88.9 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "3.3V"
+			(at 88.9 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9afc276d-2328-4eae-9ebc-76f404dbd257")
 		)
@@ -24020,25 +24272,7 @@
 				)
 			)
 		)
-	
-		(property "Power" "500mW"
-			(at 88.9 95.25 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage" "3.3V"
-			(at 88.9 95.25 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 185.42 137.16 0)
@@ -24182,6 +24416,17 @@
 				)
 			)
 		)
+		(property "Voltage" "50V"
+			(at 185.42 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "44b44da8-0798-4b5a-bd2b-7efb89562fad")
 		)
@@ -24196,16 +24441,7 @@
 				)
 			)
 		)
-	
-		(property "Voltage" "50V"
-			(at 185.42 133.35 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(sheet_instances
 		(path "/"
 			(page "1")

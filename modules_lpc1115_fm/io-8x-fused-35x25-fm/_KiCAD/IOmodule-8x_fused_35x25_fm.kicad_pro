@@ -76,7 +76,32 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "courtyards_overlap|118810000|121935000|a794f126-2b80-489b-842e-ce4a49bbe0a2|d1dad836-2a90-475d-8acb-9413b7770200",
+          ""
+        ],
+        [
+          "courtyards_overlap|119305000|99535000|44b04213-44c0-4d9b-afad-c5ddb21dc291|d3f105b0-11b8-40da-b6dd-f972265c233b",
+          ""
+        ],
+        [
+          "silk_overlap|118700000|125080000|95b83dcc-75b3-41e2-988d-4068ee684ae9|a2d69ee6-e54b-4388-9199-6af2212a8443",
+          ""
+        ],
+        [
+          "silk_overlap|118920000|125080000|349779ab-a9ad-49d0-86c1-939acdb00c8a|8d993e2c-1bee-42e3-8052-ca51939f3656",
+          ""
+        ],
+        [
+          "silk_overlap|119210000|99920000|1deb278d-c7f5-4325-8cb4-c361b34bdec3|d5b2a88c-3616-4946-94d6-1db7e4ef3b55",
+          ""
+        ],
+        [
+          "silk_overlap|119400000|99920000|2ba6d26d-9571-40dd-8876-7aa43c655772|cdd8a870-efe3-403d-9426-7b1b4ec45763",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -637,6 +662,14 @@
       {
         "netclass": "Power",
         "pattern": "/+3V3_Fused"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "/IO6"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "/IO7"
       }
     ]
   },

@@ -198,10 +198,42 @@
 				)
 			)
 		)
+		(property "Power" "500mW"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "57f51851-2f9c-49df-9968-54f8af81387b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Voltage" "3.3V"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "087256ef-557c-4f0e-8d48-90cf4292d870")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/48f1d91f-c533-4da9-8326-82002aa6cc2a")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -483,10 +515,42 @@
 				)
 			)
 		)
+		(property "Power" "500mW"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7d746917-3aa5-4c3f-8c85-64a06b412028")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Voltage" "3.3V"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e646fb31-0847-4b61-bccd-95e6f440f79d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/621049c3-21de-4673-943b-8ec2e62a52ea")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -768,10 +832,42 @@
 				)
 			)
 		)
+		(property "Power" "500mW"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c83c8aaf-a5af-4833-af4c-788d63594d50")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Voltage" "3.3V"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "41af2f70-b24f-42d2-b5d2-fb94db97d23d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/ca2f11bd-d942-4af2-bc80-ef929b3d25ed")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1070,6 +1166,12 @@
 		(path "/5a279a57-f2a4-4c0a-b512-82f8c7d28a8f")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1224,10 +1326,29 @@
 				)
 			)
 		)
+		(property "Voltage" "33V"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "80a3a056-7d92-4c60-8322-764b463b7f1d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "*polyfuse* *PTC*")
 		(path "/19719012-f002-41da-a137-3e42b5b5daa4")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1369,10 +1490,42 @@
 				)
 			)
 		)
+		(property "Power" "500mW"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d2c7a79e-7a92-4336-8f79-8d29d9c1d98d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Voltage" "3.3V"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "db4b7fac-61a2-4225-938d-19efda54d191")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/fc25a67f-80c4-4162-9229-c610a14f301f")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1667,10 +1820,29 @@
 				)
 			)
 		)
+		(property "Voltage" "33V"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "451ec2c0-4fc5-444f-ad0b-926143ae03ed")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "*polyfuse* *PTC*")
 		(path "/b0bc1888-b7f4-4e2f-814b-f62b034bc5c3")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1777,7 +1949,7 @@
 				)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "1.5k"
 			(at 0 1.65 270)
 			(unlocked yes)
 			(layer "F.SilkS")
@@ -1825,10 +1997,42 @@
 				)
 			)
 		)
+		(property "Power" "500mW"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a1616e9a-dfe6-45e1-9084-b164df8b368a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "CRCW08051K50FKEAHP"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4c5cad88-9991-4536-90f6-99a2f14916f5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/d423c34e-6703-46c4-b710-8fd9c1cf7395")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1983,10 +2187,29 @@
 				)
 			)
 		)
+		(property "Voltage" "33V"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "af6034cd-41be-45dc-8ac8-dbea0d59374d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "*polyfuse* *PTC*")
 		(path "/18f55ea9-873f-4307-8ca7-c6a9b8219712")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2093,7 +2316,7 @@
 				)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "1.5k"
 			(at 0 1.65 0)
 			(unlocked yes)
 			(layer "F.SilkS")
@@ -2141,10 +2364,42 @@
 				)
 			)
 		)
+		(property "Power" "500mW"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8e5d21eb-0002-4a60-b38b-7edeb56b1ebf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "CRCW08051K50FKEAHP"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2d07da75-ddf2-41ee-bdd8-79d015601041")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/bdf7abda-d0ec-42f5-b860-2f69088c4bb7")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2215,7 +2470,7 @@
 			(size 1.025 1.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.243902)
-			(net "/IO6R")
+			(net "/IO7R")
 			(pintype "passive")
 			(uuid "8af2953b-80ff-4eff-9879-1fd9ac389908")
 		)
@@ -2299,10 +2554,29 @@
 				)
 			)
 		)
+		(property "Voltage" "33V"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6c2441e8-77a0-45aa-9a00-b32565f6f983")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "*polyfuse* *PTC*")
 		(path "/50e5f551-a748-4318-8503-14b55d69549c")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2461,6 +2735,12 @@
 		(path "/d3e40a96-66f2-41dc-9ccd-00868dd1eaf9")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2720,10 +3000,29 @@
 				)
 			)
 		)
+		(property "Power" "125mW"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ae79e19b-8f1a-4d97-a121-e2faf1548c24")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/7a460eb9-846a-42c2-83ef-75c89310fc83")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2882,6 +3181,12 @@
 		(path "/f6929c40-889b-4d9d-a57c-939c8a9ad841")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3036,10 +3341,29 @@
 				)
 			)
 		)
+		(property "Power" "125mW"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5605a957-ca3d-43d5-9a4b-e6ef8a4dc533")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/bd7d25db-0a48-4ac9-b812-923068d94093")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3194,10 +3518,29 @@
 				)
 			)
 		)
+		(property "Power" "125mW"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bfc87bb6-38ba-44cf-a9f9-8b245aaee178")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/e0bb4749-9cca-484f-b891-8d6afa277279")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3352,10 +3695,29 @@
 				)
 			)
 		)
+		(property "Voltage" "33V"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3b2bd2fa-9cd4-439f-9420-dfc8cb3685a5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "*polyfuse* *PTC*")
 		(path "/04f905a8-d8db-43b2-b844-5953ac081fd5")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3514,6 +3876,12 @@
 		(path "/f0e1367a-b2c3-427b-8f3d-b6d6b0356ad6")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3620,7 +3988,7 @@
 				)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "1.5k"
 			(at 0 1.65 0)
 			(unlocked yes)
 			(layer "F.SilkS")
@@ -3668,10 +4036,42 @@
 				)
 			)
 		)
+		(property "Power" "500mW"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "90574264-f2ec-46c2-8529-b08c923afaf7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "CRCW08051K50FKEAHP"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "617872d4-e4ef-429c-a420-ed30761a18a5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/439643bd-8a04-4e76-b79f-b8dca76acf08")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3826,10 +4226,29 @@
 				)
 			)
 		)
+		(property "Voltage" "33V"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5a5a0859-e7c4-4f56-9991-d8a71ee949a1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "*polyfuse* *PTC*")
 		(path "/8194f7db-8127-493a-b59d-ddeaee64924a")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3988,6 +4407,12 @@
 		(path "/05d17d30-937f-427c-82a4-14a96eb67595")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4129,10 +4554,42 @@
 				)
 			)
 		)
+		(property "Power" "500mW"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e74a4084-6eee-4c4e-9911-300ae3b1f3a8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Voltage" "3.3V"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "57234c1f-ea7c-40b2-b052-2828c1bd3a35")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/70d51818-a8ce-41c6-b8f3-3f0fa0040e50")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4332,7 +4789,7 @@
 			(size 0.9 1.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/IO6R")
+			(net "/IO7R")
 			(pinfunction "K_1")
 			(pintype "passive")
 			(uuid "e14a9e7b-336c-4624-91e8-08c3f1a17137")
@@ -4414,10 +4871,42 @@
 				)
 			)
 		)
+		(property "Power" "500mW"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b619bdcb-a04b-4972-98f5-e55acc3e3222")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Voltage" "3.3V"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dbc5ee16-358e-4d2d-b52d-baaba09678ea")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/9a7ca965-0f3a-4249-b84d-d4615592df20")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4716,6 +5205,12 @@
 		(path "/a8ca621e-f500-477b-ae98-1c5186f1fd7c")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4905,7 +5400,7 @@
 				)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "1.5k"
 			(at 0 1.65 0)
 			(unlocked yes)
 			(layer "F.SilkS")
@@ -4953,10 +5448,42 @@
 				)
 			)
 		)
+		(property "Power" "500mW"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d6563fd1-de3d-46f2-b264-6b12ee46ea9c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "CRCW08051K50FKEAHP"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6eb6680e-49f1-4269-a463-04c1fe377341")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/89f783f3-a3e5-4a0b-9dd1-8fdbf8c546d1")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5115,6 +5642,12 @@
 		(path "/8e4f8cde-9794-4f7a-9615-c16e91ccb043")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5270,6 +5803,12 @@
 		(path "/dfa390a2-565f-4432-9d62-694a392ed041")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4" "5" "6" "7" "8" "9" "10")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5746,6 +6285,12 @@
 		(path "/78b5c0e7-b630-46f2-954f-c45827ebbf33")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5904,6 +6449,12 @@
 		(path "/be304974-4b46-4966-be1a-cb141dd11433")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6145,6 +6696,12 @@
 		(path "/094b9c51-50e6-4501-b6d7-33f0a8b61ec5")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6323,7 +6880,7 @@
 				)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "1.5k"
 			(at 0 1.65 0)
 			(unlocked yes)
 			(layer "F.SilkS")
@@ -6371,10 +6928,42 @@
 				)
 			)
 		)
+		(property "Power" "500mW"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b80a9b9c-f0e9-4d62-a603-8878a00ae159")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "CRCW08051K50FKEAHP"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "15cd9195-ac95-4c14-aebf-4b2e0db59eaf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/afe0fea3-90f6-411b-86ba-9d6e4927e84d")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6481,7 +7070,7 @@
 				)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "1.5k"
 			(at 0 1.65 0)
 			(unlocked yes)
 			(layer "F.SilkS")
@@ -6529,10 +7118,42 @@
 				)
 			)
 		)
+		(property "Power" "500mW"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6735b86e-e61c-4922-837f-1464e3d775e4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "CRCW08051K50FKEAHP"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ef840c91-7480-4345-a243-00cfe7c5c6dd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/1876e60e-8dab-493f-9187-3830bd4cdb1e")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6687,10 +7308,29 @@
 				)
 			)
 		)
+		(property "Power" "125mW"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "393071ec-50b3-4ecf-b016-4c06fb442df7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/a80177f1-a713-4025-a6fb-a608bc5571a3")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6845,10 +7485,29 @@
 				)
 			)
 		)
+		(property "Power" "125mW"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "35bc4e5b-5f20-4779-bdf3-af38887f8257")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/70a91be4-9c9a-431f-a393-0f21fbdd3e74")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7003,10 +7662,29 @@
 				)
 			)
 		)
+		(property "Voltage" "33V"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ca4bc695-1dca-4e5e-838f-128ce1dc1871")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "*polyfuse* *PTC*")
 		(path "/b73e6a29-c61b-489f-afe0-8057c183df17")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7165,6 +7843,12 @@
 		(path "/015992aa-fae8-47bb-ab35-20b1bcd162da")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7370,10 +8054,29 @@
 				)
 			)
 		)
+		(property "Power" "125mW"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e3a63f36-8636-4ce4-96eb-4a047e264a5d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/e45b2dd5-6bc3-4e0b-b888-c9878487d5db")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7532,6 +8235,12 @@
 		(path "/7a9f3494-441a-4b71-a1a2-66f9d3cc159a")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7784,6 +8493,12 @@
 		(path "/0a447edf-e106-4055-85f0-2581b2662832")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8021,10 +8736,29 @@
 				)
 			)
 		)
+		(property "Power" "125mW"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "071faaa1-c479-4a01-94fd-61c476e4095c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/913308d1-ef2e-4c36-adfe-c70063452fa1")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8131,7 +8865,7 @@
 				)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "1.5k"
 			(at 0 1.65 0)
 			(unlocked yes)
 			(layer "F.SilkS")
@@ -8179,10 +8913,42 @@
 				)
 			)
 		)
+		(property "Power" "500mW"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e662bce7-0708-4c8a-8d53-1cadccdc2831")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "CRCW08051K50FKEAHP"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "07e51dad-1bc2-49ae-b718-89511883b8c5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/b1f0d79b-4ad4-42b4-b0dc-7ca55564dbec")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8253,7 +9019,7 @@
 			(size 1.025 1.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.243902)
-			(net "/IO7R")
+			(net "/IO6R")
 			(pintype "passive")
 			(uuid "6d576b96-5823-407d-8ec1-faae8d6bbe90")
 		)
@@ -8324,10 +9090,42 @@
 				)
 			)
 		)
+		(property "Power" "500mW"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "50795cc2-df1f-442f-a035-f04de1eb6e76")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Voltage" "3.3V"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0a1c788d-bc80-48ae-87e7-a9d43d02ae73")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/443cf6c3-da82-401c-8a5d-a75c99f214fc")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8527,7 +9325,7 @@
 			(size 0.9 1.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/IO7R")
+			(net "/IO6R")
 			(pinfunction "K_1")
 			(pintype "passive")
 			(uuid "46895cc3-e177-4ef6-adee-32fe20e8da1e")
@@ -8609,10 +9407,42 @@
 				)
 			)
 		)
+		(property "Power" "500mW"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "417316a7-2d7e-4581-916b-02a1e99ca1da")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Voltage" "3.3V"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1a6a4f67-7193-4c3c-a180-08aedcf9dfef")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/3f0300cc-41a9-4686-b510-7d81d3e4a7d4")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8907,10 +9737,29 @@
 				)
 			)
 		)
+		(property "Voltage" "33V"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ab246d6c-3d0c-4da5-86a0-d0ae05d9536f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "*polyfuse* *PTC*")
 		(path "/7ec9824b-de2b-4f6f-a5ef-a5a665ce6ff2")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9069,6 +9918,12 @@
 		(path "/1d472fa0-6f89-42d8-ae1f-2673141187fd")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9175,7 +10030,7 @@
 				)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "1.5k"
 			(at 0 1.65 0)
 			(unlocked yes)
 			(layer "F.SilkS")
@@ -9223,10 +10078,42 @@
 				)
 			)
 		)
+		(property "Power" "500mW"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "92e45cfa-d7e5-4e43-8eb2-549fea561544")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "CRCW08051K50FKEAHP"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b76fa351-ea2a-4434-98e2-140636bf4cc2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/ac16ff82-af0a-4d46-ae94-6aea602bc589")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9385,6 +10272,12 @@
 		(path "/e2ee6541-1a68-4344-828c-431405e0d12a")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9544,10 +10437,30 @@
 				(justify mirror)
 			)
 		)
+		(property "Power" "100mW"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "0647300f-35bf-4223-a89b-c7b022998954")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/84bf8028-c5e8-4bec-834d-83f5fad07e69")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9610,7 +10523,7 @@
 			(size 0.8 0.95)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net "/IO6R")
+			(net "/IO7R")
 			(pintype "passive")
 			(uuid "0fb5836e-272b-4201-8f47-a9d7f05ddfc5")
 		)
@@ -9619,7 +10532,7 @@
 			(size 0.8 0.95)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net "/IO6")
+			(net "/IO7")
 			(pintype "passive")
 			(uuid "4635c7a3-abc1-4d71-86cc-3cab26b02d9b")
 		)
@@ -9712,6 +10625,12 @@
 		(path "/622d60cc-2385-4150-9351-60d0a75ed633")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9959,6 +10878,12 @@
 		(path "/644eaa97-1975-486e-80db-f29c713aeb98")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10233,7 +11158,7 @@
 			(size 1.475 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net "/IO7R")
+			(net "/IO6R")
 			(pintype "passive")
 			(uuid "6c65c6b1-b6e7-423f-a36a-843ea49a4aab")
 		)
@@ -10354,10 +11279,30 @@
 				(justify mirror)
 			)
 		)
+		(property "Power" "100mW"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "bac9a674-b174-4432-8655-8f9613ec2930")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/f5949d3a-d53d-4cdb-8117-558ebcda848b")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10518,10 +11463,30 @@
 				(justify mirror)
 			)
 		)
+		(property "Power" "100mW"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "63696623-1d6a-4bd5-b4d9-224d00400ed8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/7d93bccf-fb80-4476-9af2-8c565aba736d")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10696,10 +11661,30 @@
 				(justify mirror)
 			)
 		)
+		(property "Power" "100mW"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "238a58f3-434a-4ffc-aadc-101a881bf13f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/94933432-10d6-4795-8ad2-ad9c109361d0")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10872,10 +11857,30 @@
 				(justify mirror)
 			)
 		)
+		(property "Power" "100mW"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "62d40f68-a346-4e58-9efc-f010abcd87c2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/a879e99a-e862-4013-ba8e-e0c275caaa58")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11040,6 +12045,12 @@
 		(path "/75c385cb-f1c0-427f-9b30-2441f823d4f8")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "8" "4" "5" "6" "7")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11424,10 +12435,30 @@
 				(justify mirror)
 			)
 		)
+		(property "Voltage" "16V"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "0480264a-0dce-450b-bed2-37faee9acc13")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/16e3b835-882b-4d9a-bf96-40c89d892cef")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11588,10 +12619,30 @@
 				(justify mirror)
 			)
 		)
+		(property "Voltage" "10V"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "8d9250d4-9c96-4d6a-b7eb-fbd0e3547ee9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/f07cba7f-6eda-43e9-9bd4-1b6f6e86f11c")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11752,10 +12803,30 @@
 				(justify mirror)
 			)
 		)
+		(property "Voltage" "16V"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "4d59e434-6f0d-400e-9c8a-8ecd40972452")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/de6ba163-2a02-4e5b-a5e0-06f862193454")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11930,10 +13001,30 @@
 				(justify mirror)
 			)
 		)
+		(property "Power" "100mW"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "7dcac4fc-d671-44ed-961d-c5b492b04425")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/1bb2fbb4-bb41-4501-a7d5-7e4b2021b4fc")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11996,7 +13087,7 @@
 			(size 0.8 0.95)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net "/IO7")
+			(net "/IO6")
 			(pintype "passive")
 			(uuid "899636d1-a63a-4429-b7ca-e75b385ad2cf")
 		)
@@ -12098,6 +13189,12 @@
 		(path "/4ffae830-1663-4c7f-bf8c-a37a7f5fa058")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "4" "6" "5" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12476,10 +13573,30 @@
 				(justify mirror)
 			)
 		)
+		(property "Power" "100mW"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "23e4d68c-ea60-427c-9f96-e90a813629c8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/43a829cc-4511-4452-8f85-9a446c5af4d6")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12542,7 +13659,7 @@
 			(size 0.8 0.95)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net "/IO6")
+			(net "/IO7")
 			(pintype "passive")
 			(uuid "e24b9259-67ab-4d9d-9303-6e5bee7717fc")
 		)
@@ -12643,6 +13760,12 @@
 		(path "/10593f4e-1b6e-4d30-a089-9bdbbf6968bd")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "4" "3")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12826,10 +13949,30 @@
 				(justify mirror)
 			)
 		)
+		(property "Power" "100mW"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "a82ab35b-082e-4761-bd03-325f89a69582")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/a443aab9-3de6-43a1-aa90-9dda6d458748")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12994,6 +14137,12 @@
 		(path "/cdb7b5e8-f4ca-4344-9591-f1221e37078d")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13372,10 +14521,30 @@
 				(justify mirror)
 			)
 		)
+		(property "Power" "100mW"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "99fbced7-4968-4731-acd0-d781ca0d86ec")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/2e0415a7-b3e5-4039-bb44-d4d913753bc6")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13550,10 +14719,30 @@
 				(justify mirror)
 			)
 		)
+		(property "Power" "100mW"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "10eeeb72-8269-48d4-8e8f-3e9a799f62b3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/40f4984c-e98d-4958-8cfc-a3f7a275f1ed")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13728,10 +14917,30 @@
 				(justify mirror)
 			)
 		)
+		(property "Power" "100mW"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "ed64d91a-70a6-456e-aa57-5ecf10647237")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/4b512783-6bac-49ef-aae7-26030fbecc2d")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13892,10 +15101,30 @@
 				(justify mirror)
 			)
 		)
+		(property "Power" "100mW"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "209bd686-9bce-4e16-8225-251e517d7e97")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/b5e2b715-2d0b-4b69-8807-b6757af11f51")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14060,6 +15289,12 @@
 		(path "/777ae238-1f16-4ac6-8b57-a5a593a8d651")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14441,10 +15676,30 @@
 				(justify mirror)
 			)
 		)
+		(property "Power" "100mW"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "cee4934a-fe48-4b9c-a332-2b328283d284")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/c20ce8a5-977e-4985-884b-6b58a4591160")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14605,10 +15860,30 @@
 				(justify mirror)
 			)
 		)
+		(property "Voltage" "16V"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "b654fe63-6b5c-4bba-8ea6-cdcb3eccb1a4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/cdcb7fc3-0768-49eb-a49f-854c9d66e116")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14769,10 +16044,30 @@
 				(justify mirror)
 			)
 		)
+		(property "Voltage" "10V"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "5111f5e5-c08d-474c-bf39-552e6958d7de")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/81fdaea7-12bf-43e6-874c-853689a4f526")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14933,10 +16228,30 @@
 				(justify mirror)
 			)
 		)
+		(property "Power" "100mW"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "07f0a7fa-9779-44df-b687-8a9a0b1968fb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/f593578e-eb63-4ff7-a218-b5b816b569e0")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -15097,10 +16412,30 @@
 				(justify mirror)
 			)
 		)
+		(property "Power" "100mW"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "25a4a89e-2a59-4154-8bd4-8ddcc428734d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/2defc678-056e-4fdb-b9c0-4cd99a87a05b")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -15261,10 +16596,30 @@
 				(justify mirror)
 			)
 		)
+		(property "Voltage" "10V"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "69a8664f-e6f1-435f-b53b-4f0bd81a4c68")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/4e775388-e581-42d0-91cb-38f101e62d02")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -15425,10 +16780,30 @@
 				(justify mirror)
 			)
 		)
+		(property "Voltage" "16V"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "711acd96-3a8a-43a1-b747-b522d28ddf7e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/bfe5491f-c47c-4bdd-b9fd-21d8cde84525")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -15579,6 +16954,17 @@
 		(path "/e4be1284-ec05-4dd1-9ad2-0eeeeb3cbdce")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "26" "51" "52" "60" "56" "57" "59" "58" "55" "21" "22" "24" "25"
+					"46" "53" "44" "54" "1" "11" "20" "30" "38" "45" "47" "61" "49" "48"
+					"50" "6" "23" "39" "2" "3" "4" "5" "7" "8" "9" "10" "12" "13" "14" "15"
+					"16" "17" "18" "19" "27" "28" "29" "31" "32" "33" "34" "35" "36" "37"
+					"40" "41" "42" "43"
+				)
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -16046,7 +17432,7 @@
 			(size 0.875 0.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net "/IO7")
+			(net "/IO6")
 			(pinfunction "GPIO6_9")
 			(pintype "bidirectional")
 			(uuid "6646da3f-c0ef-4830-b307-12df63b90f76")
@@ -16276,7 +17662,7 @@
 			(size 0.875 0.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net "/IO6")
+			(net "/IO7")
 			(pinfunction "GPIO20_32")
 			(pintype "bidirectional")
 			(uuid "07269dfb-c5de-4079-b8a8-133a7c2628e2")
@@ -16657,10 +18043,30 @@
 				(justify mirror)
 			)
 		)
+		(property "Voltage" "50V"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "478ff2c7-0e0e-42a1-b78d-fb3d118cf6e0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/75bb34fc-c4cd-415f-8381-6be08376abad")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -16821,10 +18227,30 @@
 				(justify mirror)
 			)
 		)
+		(property "Voltage" "16V"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "a46ed203-552d-4300-b921-d1ea48ac0fe1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/fa53c5f2-efe5-4cd9-b932-9e99c8ac3040")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -16985,10 +18411,30 @@
 				(justify mirror)
 			)
 		)
+		(property "Voltage" "50V"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "15e96d09-3894-457e-b2a2-9ee6dd4a52a5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/fd018481-226e-4170-98be-22633773821b")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17149,10 +18595,30 @@
 				(justify mirror)
 			)
 		)
+		(property "Voltage" "16V"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "60009abf-d12d-4b11-a9fc-87aaf545a30b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/7bef5b65-d47e-4a55-9fd0-c2012880d6ca")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17311,10 +18777,30 @@
 				(justify mirror)
 			)
 		)
+		(property "Voltage" "16V"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "b589725f-b7db-4b76-9e7f-407b475291cb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/488fd6bc-8278-4e14-83fe-2137a8eef074")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17475,10 +18961,30 @@
 				(justify mirror)
 			)
 		)
+		(property "Power" "100mW"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "2e79a732-0772-4241-b09a-a8cfc04c45da")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/2f25ac1e-d16b-46ba-b166-06c803d4e0a4")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17637,10 +19143,30 @@
 				(justify mirror)
 			)
 		)
+		(property "Voltage" "33V"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "0943a4d6-8dfd-4f24-9095-fa0c0e6a233f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "*polyfuse* *PTC*")
 		(path "/3f0314d8-8198-40b3-b258-d6122bae328d")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17801,10 +19327,30 @@
 				(justify mirror)
 			)
 		)
+		(property "Voltage" "16V"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "2e8869d0-a027-4ee2-ba70-98bb60b0f426")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/69345a67-ca6f-44e2-b2f1-80c3490a59f8")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17965,10 +19511,30 @@
 				(justify mirror)
 			)
 		)
+		(property "Power" "100mW"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "f5948044-fcd2-4819-a7ff-90c2edce6b1d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/a2a7379c-a2e2-4fc5-9425-7496a134d942")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -18130,6 +19696,12 @@
 		(path "/19ef9b43-edfa-4dbd-85f8-a179b1495317")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -18319,6 +19891,12 @@
 		(path "/548cc276-6c2d-4461-9ee1-6a5097a3c31c")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -18602,7 +20180,7 @@
 			(size 1.475 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net "/IO6R")
+			(net "/IO7R")
 			(pintype "passive")
 			(uuid "4f5aefb9-e59c-4548-b4d0-f9258863b26f")
 		)
@@ -18700,10 +20278,30 @@
 				(justify mirror)
 			)
 		)
+		(property "Voltage" "16V"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "9b195074-8a17-4ad1-8620-f2a4689b7283")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/e87e1475-ef03-4d89-9993-dee256b46c71")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -18864,10 +20462,30 @@
 				(justify mirror)
 			)
 		)
+		(property "Voltage" "16V"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "90b38028-5e5b-40b7-8d61-e4f53c98926e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/bb279993-2195-4dad-9f04-7849826f0da5")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -19028,10 +20646,30 @@
 				(justify mirror)
 			)
 		)
+		(property "Voltage" "10V"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "eafff9ab-b807-48e5-8706-1f585888b387")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/8b901ade-a685-40dd-aacd-95d46a972c65")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -19192,10 +20830,30 @@
 				(justify mirror)
 			)
 		)
+		(property "Voltage" "16V"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "b907a469-9576-4f3d-86aa-0264f4122f53")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/6e169150-35c2-4686-8c31-5a02fcc69386")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -19356,10 +21014,30 @@
 				(justify mirror)
 			)
 		)
+		(property "Power" "100mW"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "6581db8b-fb98-4fcf-b3ef-11ff996fe0fd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/369c0d55-8fcd-4d01-8006-b595ba6f95e7")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -19422,7 +21100,7 @@
 			(size 0.8 0.95)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net "/IO7R")
+			(net "/IO6R")
 			(pintype "passive")
 			(uuid "d8946d43-6632-44dc-a34c-125c5956f63d")
 		)
@@ -19431,7 +21109,7 @@
 			(size 0.8 0.95)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net "/IO7")
+			(net "/IO6")
 			(pintype "passive")
 			(uuid "d3c0be34-53d7-46a7-b650-304ca40a0bc5")
 		)
@@ -19524,6 +21202,12 @@
 		(path "/57679197-1dc9-4667-8867-e7f530b492ca")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "5" "7" "9" "2" "4" "6" "8" "10")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -19865,6 +21549,12 @@
 		(path "/3d032ca7-d669-463e-926b-1d2c376dac01")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -20067,10 +21757,30 @@
 				(justify mirror)
 			)
 		)
+		(property "Voltage" "50V"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "396510ff-7a99-47f6-b45e-30b7a241b694")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/d932f67b-87ec-46d4-b049-41c141359a53")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -20245,10 +21955,30 @@
 				(justify mirror)
 			)
 		)
+		(property "Power" "100mW"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "344efee5-494a-41c0-b811-9f20e73e92f9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/f6bff4a7-cdaa-4d84-88b1-c220634af15d")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -20409,10 +22139,30 @@
 				(justify mirror)
 			)
 		)
+		(property "Voltage" "16V"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "38fdcb61-6b8e-4bea-bcb1-2470796ebea1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/239da85f-6ae3-4d88-b7eb-64f9aaf45206")
 		(sheetname "/")
 		(sheetfile "IOmodule-8x_fused_35x25_fm.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -22011,7 +23761,7 @@
 		(end 125 108.95)
 		(width 0.15)
 		(layer "F.Cu")
-		(net "/IO6R")
+		(net "/IO7R")
 		(uuid "20187fed-2c0a-4a4e-9eb0-92d2fdf20be3")
 	)
 	(segment
@@ -22019,7 +23769,7 @@
 		(end 125 108.65737)
 		(width 0.15)
 		(layer "F.Cu")
-		(net "/IO6R")
+		(net "/IO7R")
 		(uuid "6a3d7412-e18d-4a19-b9b5-14b77ac038f9")
 	)
 	(segment
@@ -22027,7 +23777,7 @@
 		(end 124.1 106.75)
 		(width 0.15)
 		(layer "F.Cu")
-		(net "/IO6R")
+		(net "/IO7R")
 		(uuid "7a1b8bd2-ffab-4a10-b074-0b1aedc98855")
 	)
 	(segment
@@ -22035,7 +23785,7 @@
 		(end 124.1 107.75737)
 		(width 0.15)
 		(layer "F.Cu")
-		(net "/IO6R")
+		(net "/IO7R")
 		(uuid "8707ad3e-0a2d-49ee-bd55-ebed7af320e7")
 	)
 	(segment
@@ -22043,7 +23793,7 @@
 		(end 123.85 106.5)
 		(width 0.15)
 		(layer "F.Cu")
-		(net "/IO6R")
+		(net "/IO7R")
 		(uuid "bca978a2-5631-480d-bd75-9593e810fc0c")
 	)
 	(via
@@ -22051,7 +23801,7 @@
 		(size 0.45)
 		(drill 0.2)
 		(layers "F.Cu" "B.Cu")
-		(net "/IO6R")
+		(net "/IO7R")
 		(uuid "728c4de5-3f16-4496-aad9-0e9bf337ecbe")
 	)
 	(segment
@@ -22059,7 +23809,7 @@
 		(end 126.85 108.95)
 		(width 0.15)
 		(layer "B.Cu")
-		(net "/IO6R")
+		(net "/IO7R")
 		(uuid "4ad38fe2-1a53-4372-8d87-a9a718791cc2")
 	)
 	(segment
@@ -22067,7 +23817,7 @@
 		(end 128.425 111)
 		(width 0.15)
 		(layer "B.Cu")
-		(net "/IO6R")
+		(net "/IO7R")
 		(uuid "5ee0e20c-b6f1-4def-97ad-98f41fbc0861")
 	)
 	(segment
@@ -22075,7 +23825,7 @@
 		(end 127.7 109.8)
 		(width 0.15)
 		(layer "B.Cu")
-		(net "/IO6R")
+		(net "/IO7R")
 		(uuid "938d42a5-f284-4d81-99e5-dce4a4e9c563")
 	)
 	(segment
@@ -22083,7 +23833,7 @@
 		(end 125 108.95)
 		(width 0.15)
 		(layer "B.Cu")
-		(net "/IO6R")
+		(net "/IO7R")
 		(uuid "a45626f8-4346-4cc2-a61e-f31be5e9b69c")
 	)
 	(segment
@@ -22091,7 +23841,7 @@
 		(end 124.9125 108.95)
 		(width 0.15)
 		(layer "B.Cu")
-		(net "/IO6R")
+		(net "/IO7R")
 		(uuid "c936e73b-73e2-45c7-b634-d3f21c4794d8")
 	)
 	(segment
@@ -22099,7 +23849,7 @@
 		(end 127.7 110.675)
 		(width 0.15)
 		(layer "B.Cu")
-		(net "/IO6R")
+		(net "/IO7R")
 		(uuid "d208e922-613b-4cb0-b551-eeac94675750")
 	)
 	(segment
@@ -22107,7 +23857,7 @@
 		(end 128.025 111)
 		(width 0.15)
 		(layer "B.Cu")
-		(net "/IO6R")
+		(net "/IO7R")
 		(uuid "f9b62713-8b0b-4b80-a323-aa55e32e9682")
 	)
 	(segment
@@ -25212,7 +26962,7 @@
 		(end 122.25 109.5)
 		(width 0.15)
 		(layer "F.Cu")
-		(net "/IO7R")
+		(net "/IO6R")
 		(uuid "22d13042-ec54-4d63-b9fe-eda4f5b590e6")
 	)
 	(segment
@@ -25220,7 +26970,7 @@
 		(end 121.75 109.5)
 		(width 0.15)
 		(layer "F.Cu")
-		(net "/IO7R")
+		(net "/IO6R")
 		(uuid "3aef560f-bd60-4310-9e9f-932bcac889f1")
 	)
 	(segment
@@ -25228,7 +26978,7 @@
 		(end 124.1 109)
 		(width 0.15)
 		(layer "F.Cu")
-		(net "/IO7R")
+		(net "/IO6R")
 		(uuid "ed9695e1-7f95-4701-8b8f-894dfb1a6abd")
 	)
 	(via
@@ -25236,7 +26986,7 @@
 		(size 0.45)
 		(drill 0.2)
 		(layers "F.Cu" "B.Cu")
-		(net "/IO7R")
+		(net "/IO6R")
 		(uuid "22ec81d8-cf29-42d9-b9c8-459406ca0ab0")
 	)
 	(via
@@ -25244,7 +26994,7 @@
 		(size 0.45)
 		(drill 0.2)
 		(layers "F.Cu" "B.Cu")
-		(net "/IO7R")
+		(net "/IO6R")
 		(uuid "7bdedc51-f7a8-4f4b-9b1d-f011e81ed670")
 	)
 	(segment
@@ -25252,7 +27002,7 @@
 		(end 106.05 115.8125)
 		(width 0.15)
 		(layer "B.Cu")
-		(net "/IO7R")
+		(net "/IO6R")
 		(uuid "195aa6fb-68cf-48e0-86a9-4e799cb52e27")
 	)
 	(segment
@@ -25260,7 +27010,7 @@
 		(end 105.75 114.5)
 		(width 0.15)
 		(layer "B.Cu")
-		(net "/IO7R")
+		(net "/IO6R")
 		(uuid "c2333674-4d16-47dc-8929-a471a1be7edd")
 	)
 	(segment
@@ -25268,7 +27018,7 @@
 		(end 105.75 115.5125)
 		(width 0.15)
 		(layer "B.Cu")
-		(net "/IO7R")
+		(net "/IO6R")
 		(uuid "eeb2149d-a189-4807-a547-48ecf54097f7")
 	)
 	(segment
@@ -25276,7 +27026,7 @@
 		(end 121.5 110.25)
 		(width 0.15)
 		(layer "In2.Cu")
-		(net "/IO7R")
+		(net "/IO6R")
 		(uuid "1ecd0c96-4616-4828-a11d-b75bf94c7cb1")
 	)
 	(segment
@@ -25284,7 +27034,7 @@
 		(end 114.472182 110.25)
 		(width 0.15)
 		(layer "In2.Cu")
-		(net "/IO7R")
+		(net "/IO6R")
 		(uuid "20270d34-b57a-4018-a949-bd573ec6c195")
 	)
 	(segment
@@ -25292,7 +27042,7 @@
 		(end 114.772182 110.55)
 		(width 0.15)
 		(layer "In2.Cu")
-		(net "/IO7R")
+		(net "/IO6R")
 		(uuid "29d82bf7-febc-4d7f-90d4-206311899277")
 	)
 	(segment
@@ -25300,7 +27050,7 @@
 		(end 105.5 112.863603)
 		(width 0.15)
 		(layer "In2.Cu")
-		(net "/IO7R")
+		(net "/IO6R")
 		(uuid "31dae766-fd32-45fa-b971-19490b49d931")
 	)
 	(segment
@@ -25308,7 +27058,7 @@
 		(end 109.517206 111.8)
 		(width 0.15)
 		(layer "In2.Cu")
-		(net "/IO7R")
+		(net "/IO6R")
 		(uuid "53788bc7-3192-4cad-bebd-6d0e2ba4e7b0")
 	)
 	(segment
@@ -25316,7 +27066,7 @@
 		(end 108.977818 111.8)
 		(width 0.15)
 		(layer "In2.Cu")
-		(net "/IO7R")
+		(net "/IO6R")
 		(uuid "63f7ee9f-08a7-4804-b965-c7f05fbefd39")
 	)
 	(segment
@@ -25324,7 +27074,7 @@
 		(end 106.563603 111.8)
 		(width 0.15)
 		(layer "In2.Cu")
-		(net "/IO7R")
+		(net "/IO6R")
 		(uuid "74ee1d53-985f-4ffa-a779-032482927c70")
 	)
 	(segment
@@ -25332,7 +27082,7 @@
 		(end 115.219084 110.55)
 		(width 0.15)
 		(layer "In2.Cu")
-		(net "/IO7R")
+		(net "/IO6R")
 		(uuid "a8e94902-458b-4010-9b6d-bb627da76d06")
 	)
 	(segment
@@ -25340,7 +27090,7 @@
 		(end 105.5 114.25)
 		(width 0.15)
 		(layer "In2.Cu")
-		(net "/IO7R")
+		(net "/IO6R")
 		(uuid "b4a12bcb-bcb6-43c3-90c2-23000c9e2dda")
 	)
 	(segment
@@ -25348,7 +27098,7 @@
 		(end 105.75 114.5)
 		(width 0.15)
 		(layer "In2.Cu")
-		(net "/IO7R")
+		(net "/IO6R")
 		(uuid "c2475f96-f63a-46ca-a590-0ed53038be2b")
 	)
 	(segment
@@ -25356,7 +27106,7 @@
 		(end 108.727818 112.05)
 		(width 0.15)
 		(layer "In2.Cu")
-		(net "/IO7R")
+		(net "/IO6R")
 		(uuid "d2662372-4162-45ec-9346-86da2ef04e63")
 	)
 	(segment
@@ -25364,7 +27114,7 @@
 		(end 115.519084 110.25)
 		(width 0.15)
 		(layer "In2.Cu")
-		(net "/IO7R")
+		(net "/IO6R")
 		(uuid "d9544dfb-bd84-44c8-9f4d-ae8ec53b161e")
 	)
 	(segment
@@ -25372,7 +27122,7 @@
 		(end 111.067206 110.25)
 		(width 0.15)
 		(layer "In2.Cu")
-		(net "/IO7R")
+		(net "/IO6R")
 		(uuid "db3af999-7ba0-4c7e-9b2e-70f9bda8ac0d")
 	)
 	(segment
@@ -25380,7 +27130,7 @@
 		(end 108.022182 111.8)
 		(width 0.15)
 		(layer "In2.Cu")
-		(net "/IO7R")
+		(net "/IO6R")
 		(uuid "eaf39dda-dae9-443a-aa93-ac3c824fbcf8")
 	)
 	(segment
@@ -25388,7 +27138,7 @@
 		(end 108.272182 112.05)
 		(width 0.15)
 		(layer "In2.Cu")
-		(net "/IO7R")
+		(net "/IO6R")
 		(uuid "f564c53f-740a-4da0-be03-0394961a0214")
 	)
 	(segment
@@ -25396,7 +27146,7 @@
 		(end 117.158842 108.6)
 		(width 0.15)
 		(layer "B.Cu")
-		(net "/IO6")
+		(net "/IO7")
 		(uuid "0f0fb884-8e2d-4e16-8df2-337ac34bc2e8")
 	)
 	(segment
@@ -25404,7 +27154,7 @@
 		(end 120.691158 107.95)
 		(width 0.15)
 		(layer "B.Cu")
-		(net "/IO6")
+		(net "/IO7")
 		(uuid "5025a626-4b25-44bd-aa69-6ebf7a85e2c5")
 	)
 	(segment
@@ -25412,7 +27162,7 @@
 		(end 117.808842 107.95)
 		(width 0.15)
 		(layer "B.Cu")
-		(net "/IO6")
+		(net "/IO7")
 		(uuid "707f3b7d-47d9-478a-9bb0-e19290083b1a")
 	)
 	(segment
@@ -25420,7 +27170,7 @@
 		(end 129 108.5)
 		(width 0.15)
 		(layer "B.Cu")
-		(net "/IO6")
+		(net "/IO7")
 		(uuid "74484d98-198f-4bdc-bb49-ee36461912e8")
 	)
 	(segment
@@ -25428,7 +27178,7 @@
 		(end 131.925 111)
 		(width 0.15)
 		(layer "B.Cu")
-		(net "/IO6")
+		(net "/IO7")
 		(uuid "902de992-d473-4524-a2ed-eb0952676206")
 	)
 	(segment
@@ -25436,7 +27186,7 @@
 		(end 130.075 109.575)
 		(width 0.15)
 		(layer "B.Cu")
-		(net "/IO6")
+		(net "/IO7")
 		(uuid "a2dae3a6-5f43-4180-9622-e99a78fa0575")
 	)
 	(segment
@@ -25444,7 +27194,7 @@
 		(end 121.241158 108.5)
 		(width 0.15)
 		(layer "B.Cu")
-		(net "/IO6")
+		(net "/IO7")
 		(uuid "bcc0e201-0811-4db1-bc3c-aeca1f2d430e")
 	)
 	(segment
@@ -25452,7 +27202,7 @@
 		(end 130.075 111)
 		(width 0.15)
 		(layer "B.Cu")
-		(net "/IO6")
+		(net "/IO7")
 		(uuid "bebd8d58-6def-453a-b689-15cdee666231")
 	)
 	(segment
@@ -26492,7 +28242,7 @@
 		(end 105.75 111.25)
 		(width 0.15)
 		(layer "B.Cu")
-		(net "/IO7")
+		(net "/IO6")
 		(uuid "23c1b465-df55-413d-a28c-345b2b47af25")
 	)
 	(segment
@@ -26500,7 +28250,7 @@
 		(end 107.972182 111.25)
 		(width 0.15)
 		(layer "B.Cu")
-		(net "/IO7")
+		(net "/IO6")
 		(uuid "8a6787bb-f3cf-4e85-b864-6a0dc420b24d")
 	)
 	(segment
@@ -26508,7 +28258,7 @@
 		(end 108.622182 110.6)
 		(width 0.15)
 		(layer "B.Cu")
-		(net "/IO7")
+		(net "/IO6")
 		(uuid "b86946db-d918-45ef-a0af-731212a1fc7d")
 	)
 	(segment
@@ -26516,7 +28266,7 @@
 		(end 105.75 110.325)
 		(width 0.15)
 		(layer "B.Cu")
-		(net "/IO7")
+		(net "/IO6")
 		(uuid "e0a63336-2583-480e-9b30-f1cc086a060e")
 	)
 	(segment
@@ -26524,7 +28274,7 @@
 		(end 105.75 111.25)
 		(width 0.15)
 		(layer "B.Cu")
-		(net "/IO7")
+		(net "/IO6")
 		(uuid "f39001c6-9454-468d-ab12-cbb0a81aaf10")
 	)
 	(segment
