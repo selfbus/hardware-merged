@@ -45,3 +45,22 @@ fp-info-cache
 
 # Local project settings
 *.kicad_prl
+# KiCad: temporary / user-local files
+*.kicad_prl
+*-unsaved-export-*
+*.lck
+_autosave-*
+*-backups/
+_restore_backup_*/
+.history/
+fp-info-cache
+*.bak
+*.bck
+*-bak
+\#auto_saved_files#
+temp-freerouting.dsn
+*.ses
+
+# KiCad: generated outputs (fab files, 3D export)
+**/_KiCAD/production/
+**/_KiCAD/*.step
