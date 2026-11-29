@@ -62,5 +62,5 @@ temp-freerouting.dsn
 *.ses
 
 # KiCad: generated outputs (fab files, 3D export)
-**/_KiCAD/production/
-**/_KiCAD/*.step
+modules_lpc1115_fm/io-8x-fused-35x25-fm/*/production/
+modules_lpc1115_fm/io-8x-fused-35x25-fm/*/*.step
