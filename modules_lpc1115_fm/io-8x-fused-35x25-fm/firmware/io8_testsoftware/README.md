@@ -4,6 +4,24 @@ Test firmware for the Selfbus IO module **IO-8x fused 35x25 FM** (RP2354A).
 It provides an interactive terminal (English) on the serial pins of the
 debug connector **JP7**.
 
+## Supported hardware
+
+| Board version | Folder | MCU | Supported |
+| ------------- | ------ | --- | --------- |
+| Original (Eagle) | `../../` (`*.sch` / `*.brd`) | LPC1115 | **no** |
+| v1.9 (obsolete) | [`io-8x-fused-35x25-fm_v1.9-Obsolete`](../../io-8x-fused-35x25-fm_v1.9-Obsolete/) | RP2354A, stepping A2 | yes |
+| v2.0 | [`io-8x-fused-35x25-fm_v2.0`](../../io-8x-fused-35x25-fm_v2.0/) | RP2354A, stepping A3/A4 | yes |
+
+The firmware is built with the Pico SDK for the RP2350 and cannot run on the
+LPC1115-based original board.
+
+v1.9 and v2.0 share the same MCU pin mapping but have different input
+circuits. The firmware picks the board version at runtime from the RP2350
+chip stepping (`board_is_v1()` in `src/board.h`): stepping A2 is treated as
+v1.9, everything newer as v2.0. **Limitation:** this only holds as long as
+v1.9 boards are assembled with A2 chips. A v1.9 board with a newer RP2354
+would be detected as v2.0.
+
 ## Terminal connection (JP7 "SWD/ISP", 2x5)
 
 | JP7 pin | Signal  | MCU    | connect to USB-UART |
